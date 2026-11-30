@@ -87,7 +87,17 @@ button.s{background:var(--card);color:var(--fg);border:1px solid var(--line);bor
 .rel div{font-size:13px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin-bottom:6px;cursor:pointer;background:#0f151d}
 .rel div small{display:block;color:var(--mut);font-size:11px;margin-top:2px}
 #timev{display:none}
-.tabs .tab{font-size:13px;padding:9px 4px}
+.tabs .tab{font-size:12px;padding:9px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#guestv{display:none}
+.fsel{display:flex;gap:6px;align-items:center;margin:4px 0 8px;flex-wrap:wrap}
+.fsel select{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:7px 8px;font-size:13px;max-width:48%}
+.fsel span{color:var(--mut);font-size:12px}
+.typ{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:1px 7px;margin:4px 4px 0 0;color:var(--fg);background:#0f151d}
+.gh{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:8px;cursor:pointer}
+.gh .av{width:40px;height:40px;border-radius:50%;background:#1c3a2c;display:grid;place-items:center;font-weight:700;color:var(--acc);flex:none}
+.gh b{flex:1}.gh span{color:var(--mut);font-size:12px}
+.geps{margin:-2px 0 12px 14px;border-left:2px solid var(--line);padding-left:10px;display:none}.geps.on{display:block}
+.uf{font:600 1.2px system-ui;fill:#6c8299;text-anchor:middle;pointer-events:none}
 </style>
 </head>
 <body>
@@ -96,18 +106,22 @@ button.s{background:var(--card);color:var(--fg);border:1px solid var(--line);bor
   <div><h1>Hangar 18</h1><p id="sub1">▶ abre o MP3 original, sem anúncios · toque no título para ver detalhes</p><a class="sub" id="feedlink" href="feed.xml" style="display:none">📡 Assinar no app de podcast (feed RSS)</a></div>
 </header>
 <div class="wrap">
-  <div class="tabs"><button class="tab on" id="tList">📋 Lista</button><button class="tab" id="tTime">🕰️ Linha do tempo</button><button class="tab" id="tMap">🗺️ Mapa</button></div>
+  <div class="tabs"><button class="tab on" id="tList">📋 Lista</button><button class="tab" id="tTime">🕰️ Tempo</button><button class="tab" id="tMap">🗺️ Mapa</button><button class="tab" id="tGuest">🎙️ Convidados</button></div>
+  <div id="guestv"><div class="bar"><span id="gmsg"></span></div><div id="glist"></div></div>
   <div id="timev"><div class="bar"><span id="tmsg"></span></div><div id="tlist"></div></div>
   <div id="mapv">
+    <div class="chips" id="mchips"></div>
+    <div class="fsel"><select id="mdec"></select><select id="mtype"></select><span id="mcount"></span></div>
     <div id="mapw"><svg id="map" xmlns="http://www.w3.org/2000/svg"></svg><div class="mz"><button id="zIn">+</button><button id="zOut">−</button><button id="zBr">BR</button><button id="zW">🌍</button></div><div id="tip"></div></div>
     <div class="legend"><span><i style="background:#7CFFB2"></i>Brasil</span><span><i style="background:#6FB7FF"></i>Internacional</span><span><i style="border:2px solid #FFD166"></i>Local aproximado</span></div>
-    <div id="mapnote">Arraste para mover, pinça ou +/− para zoom. Toque num pin para ver o episódio. Contornos simplificados.</div>
+    <div id="mapnote">Arraste para mover, pinça ou +/− para zoom. Toque num pin para ver o episódio.</div>
     <div id="pick"></div>
   </div>
   <div id="listv">
   <input id="q" type="search" placeholder="Buscar episódio…">
   <div id="cont"></div>
   <div class="chips" id="chips"></div>
+  <div class="fsel"><select id="ltype"></select></div>
   <div class="bar"><span id="msg"></span><button class="s" id="ord">Mais antigos primeiro</button></div>
   <div id="list"></div>
   </div>
@@ -215,7 +229,7 @@ function render(){
   if(cat==="series"){let n=0;Object.keys(SER).forEach(k=>{const eps=SER[k].filter(e=>!q||e.title.toLowerCase().includes(q)||k.toLowerCase().includes(q));if(!eps.length)return;
     const h=document.createElement("div");h.className="ctitle";const done=SER[k].filter(e=>seen[e.url]).length;h.textContent="📚 "+k+" · "+done+"/"+SER[k].length+" ouvidos";list.appendChild(h);
     eps.forEach(e=>{list.appendChild(card(e));n++})});$("msg").textContent=Object.keys(SER).length+" séries · "+n+" episódios";return}
-  const arr=FALLBACK.filter(e=>(cat==="todos"||(cat==="fav"?favs[e.url]:e.cat===cat))&&(!q||e.title.toLowerCase().includes(q)))
+  const ty=$("ltype").value;const arr=FALLBACK.filter(e=>(cat==="todos"||(cat==="fav"?favs[e.url]:e.cat===cat))&&(!ty||e.types.includes(ty))&&(!q||e.title.toLowerCase().includes(q)))
     .sort((a,b)=>asc?a.date-b.date:b.date-a.date);
   arr.forEach(e=>list.appendChild(card(e)));
   $("msg").textContent=arr.length+" episódios";
@@ -237,6 +251,7 @@ function card(e){
     links(e).forEach(([l,u])=>{const x=document.createElement("a");x.href=u;x.rel="noreferrer";x.textContent=l;m.appendChild(x)});
     if(e.pin){const t=d.querySelector(".t > span");t.append(" · 📍 "+e.pin[2])}
     {const pp=(typeof pos!=="undefined"&&pos[e.url])||0;if(pp>30&&e.dur){const pr=document.createElement("div");pr.className="prog";pr.innerHTML="<i></i>";pr.firstChild.style.width=Math.min(100,pp/e.dur*100)+"%";d.querySelector(".t").appendChild(pr)}}
+    if(e.types&&e.types.length){const tw=document.createElement("div");e.types.forEach(t=>{const x=document.createElement("span");x.className="typ";x.textContent=TLAB[t];tw.appendChild(x)});d.querySelector(".t").appendChild(tw)}
     if(e.dec){const dd=document.createElement("span");dd.className="ser";dd.style.color="var(--mut)";dd.textContent="🕰️ "+decLabel(e.dec);d.querySelector(".t > span").append(dd)}
     if(e.series){const sb=document.createElement("span");sb.className="ser";sb.textContent="📚 "+(SER[e.series].indexOf(e)+1)+"/"+SER[e.series].length;d.querySelector(".t > span").append(sb)}
     return d;
@@ -251,6 +266,7 @@ function openModal(e){
   const h=document.createElement("h2");h.textContent=e.title;sh.appendChild(h);
   const meta=document.createElement("div");meta.className="meta";
   meta.textContent=e.date.toLocaleDateString("pt-BR",{timeZone:"UTC",day:"2-digit",month:"long",year:"numeric"})+" · "+fmt(e.dur)+(e.pin?" · 📍 "+e.pin[2]:"")+(e.dec?" · 🕰️ "+(e.dec<1900?"caso do século XIX":"caso dos "+decLabel(e.dec).toLowerCase()):"");sh.appendChild(meta);
+  if(e.types.length){const tw=document.createElement("div");tw.style.margin="-4px 0 10px";e.types.forEach(t=>{const x=document.createElement("span");x.className="typ";x.textContent=TLAB[t];tw.appendChild(x)});sh.appendChild(tw)}
   const p=document.createElement("p");p.className="desc";p.textContent=descOf(e);sh.appendChild(p);
   const acts=document.createElement("div");acts.className="acts";
   const a=document.createElement("a");a.className="play";a.href=e.url;a.rel="noreferrer";a.textContent=seen[e.url]?"✓ Ouvir de novo":"▶ Ouvir episódio";
@@ -322,15 +338,17 @@ function buildMap(){
   const g=el("g",{},svg);
   for(let lat=-60;lat<=80;lat+=20)el("line",{x1:0,x2:W,y1:Y(lat),y2:Y(lat),stroke:"#16222e","stroke-width":.3,"class":"ln"},g);
   for(let lon=-180;lon<=180;lon+=30)el("line",{x1:X(lon),x2:X(lon),y1:0,y2:H,stroke:"#16222e","stroke-width":.3,"class":"ln"},g);
-  LAND.forEach(poly=>el("path",{d:"M"+poly.map(([a,b])=>X(a).toFixed(2)+","+Y(b).toFixed(2)).join("L")+"Z",fill:"#1e2c3a",stroke:"#33475c","stroke-width":.3,"class":"ln","stroke-linejoin":"round"},g));
-  el("path",{d:"M"+BR_BORDER.map(([a,b])=>X(a)+","+Y(b)).join("L"),fill:"none",stroke:"#3f5a73","stroke-width":.3,"stroke-dasharray":"1 .6","class":"ln"},g);
+  const landg=el("g",{id:"landg"},g);
+  LAND.forEach(poly=>el("path",{d:"M"+poly.map(([a,b])=>X(a).toFixed(2)+","+Y(b).toFixed(2)).join("L")+"Z",fill:"#1e2c3a",stroke:"#33475c","stroke-width":.3,"class":"ln","stroke-linejoin":"round"},landg));
+  el("g",{id:"statesg"},g);
+  el("path",{id:"brb",d:"M"+BR_BORDER.map(([a,b])=>X(a)+","+Y(b)).join("L"),fill:"none",stroke:"#3f5a73","stroke-width":.3,"stroke-dasharray":"1 .6","class":"ln"},g);
   const pg=el("g",{},svg);
   FALLBACK.filter(e=>e.pin).sort((a,b)=>a.pin[3]-b.pin[3]).forEach(e=>{
     const ap=e.pin[3],col=e.cat==="intl"?"#6FB7FF":"#7CFFB2";
     const c=el("circle",{cx:X(e.pin[1]),cy:Y(e.pin[0]),fill:ap?"rgba(255,209,102,.15)":col,stroke:ap?"#FFD166":"#0b0f14",style:"cursor:pointer"},pg);
     if(ap)c.dataset.ap=1;c._ep=e;pinEls.push(c);
   });
-  $("mapnote").textContent+=" "+pinEls.length+" episódios com local no mapa.";
+  applyMapFilter();loadRealGeo();
   // interactions
   const pts=new Map();let last=null,moved=0,pinchD=0;
   const toSvg=(cx,cy)=>{const b=svg.getBoundingClientRect();return[vb.x+(cx-b.left)/b.width*vb.w,vb.y+(cy-b.top)/b.height*vb.h]};
@@ -347,7 +365,7 @@ function buildMap(){
     if(ev.type==="pointerup"&&moved<8&&pts.size===0){
       // nearest pin within tolerance
       const[px,py]=toSvg(ev.clientX,ev.clientY),tol=vb.w/W*9;let best=null,bd=1e9;
-      pinEls.forEach(c=>{const d=Math.hypot(c.cx.baseVal.value-px,c.cy.baseVal.value-py);if(d<bd){bd=d;best=c}});
+      pinEls.forEach(c=>{if(c.style.display==="none")return;const d=Math.hypot(c.cx.baseVal.value-px,c.cy.baseVal.value-py);if(d<bd){bd=d;best=c}});
       if(best&&bd<tol)pick(best,ev);else $("tip").style.display="none";
     }};
   svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
@@ -360,7 +378,7 @@ function buildMap(){
 let sel=null;
 function pick(c){
   const e=c._ep;
-  const same=pinEls.filter(p=>Math.abs(p._ep.pin[0]-e.pin[0])<.3&&Math.abs(p._ep.pin[1]-e.pin[1])<.3).map(p=>p._ep);
+  const same=pinEls.filter(p=>p.style.display!=="none"&&Math.abs(p._ep.pin[0]-e.pin[0])<.3&&Math.abs(p._ep.pin[1]-e.pin[1])<.3).map(p=>p._ep);
   $("tip").style.display="block";$("tip").textContent="📍 "+e.pin[2]+(same.length>1?" · "+same.length+" episódios":"");
   const box=$("pick");box.innerHTML="";
   same.sort((a,b)=>a.date-b.date).forEach(x=>{const k=card(x);if(same.length===1)k.classList.add("open");box.appendChild(k)});
@@ -428,12 +446,76 @@ function renderTime(){
   $("tmsg").textContent=ds.length+" episódios com a época do caso identificada, agrupados pela década em que o caso aconteceu";
 }
 function showView(v){
-  ["listv","timev","mapv"].forEach(id=>$(id).style.display="none");["tList","tTime","tMap"].forEach(id=>$(id).classList.remove("on"));
+  ["listv","timev","mapv","guestv"].forEach(id=>$(id).style.display="none");["tList","tTime","tMap","tGuest"].forEach(id=>$(id).classList.remove("on"));
+  if(v==="guest"){$("guestv").style.display="block";$("tGuest").classList.add("on");renderGuests();return}
   if(v==="map"){showMap();return}
   if(v==="time"){$("timev").style.display="block";$("tTime").classList.add("on");renderTime();return}
   $("listv").style.display="block";$("tList").classList.add("on");render();
 }
-$("tTime").onclick=()=>showView("time");$("tList").onclick=()=>showView("list");$("tMap").onclick=()=>showView("map");
+
+// ===== Tipo de caso (etiquetas por palavras-chave do título e do resumo) =====
+const TYPES=[["abducao","👽 Abdução",/abdu|raptor/i],["encontro","🤝 Encontro com seres",/encontro|contato|seres|\bser\b|humanoide|lutou|luta corporal/i],
+ ["avistamento","🛸 Avistamento",/avistamento|objeto luminoso|OVNI|objeto|esfera|luzes/i],["militar","🎖️ Militar e governo",/militar|Força Aérea|FAB|\bbase\b|Pentágono|Marinha|Fort Dix|Nimitz|Rendlesham|Blue Book|soldado|Sargento|Operação Prato|Black Budget|Área 51|patrulheiro|policial|polícia/i],
+ ["queda","💥 Queda e artefatos",/caiu|cai |queda|artefato|Roswell|OVNI cai/i],["criatura","🐾 Criaturas",/criatura|Chupa|monstro|gigante|mutila/i]];
+const TLAB=Object.fromEntries(TYPES.map(t=>[t[0],t[1]]));
+FALLBACK.forEach(e=>{e.types=[];if(e.cat==="avisos"||e.cat==="especiais")return;
+  const n=epNum(e),txt=e.title+" "+(n&&DESC[n]||"");TYPES.forEach(([k,,r])=>{if(r.test(txt))e.types.push(k)})});
+function fillSel(id,first,opts){const s=$(id);s.innerHTML="";[["",first],...opts].forEach(([v,l])=>{const o=document.createElement("option");o.value=v;o.textContent=l;s.appendChild(o)})}
+const typeOpts=TYPES.map(t=>[t[0],t[1]+" ("+FALLBACK.filter(e=>e.types.includes(t[0])).length+")"]);
+fillSel("ltype","Tipo de caso: todos",typeOpts);$("ltype").onchange=render;
+// ===== Convidados =====
+function renderGuests(){
+  const map={};FALLBACK.forEach(e=>e.guests.forEach(g=>(map[g]=map[g]||[]).push(e)));
+  const gs=Object.keys(map).sort((a,b)=>map[b].length-map[a].length||a.localeCompare(b));
+  const box=$("glist");box.innerHTML="";
+  gs.forEach(g=>{const eps=map[g].sort((a,b)=>a.date-b.date);
+    const h=document.createElement("div");h.className="gh";h.innerHTML='<div class="av"></div><b></b><span></span>';
+    h.querySelector(".av").textContent=g.split(" ").map(w=>w[0]).slice(0,2).join("");h.querySelector("b").textContent=g;
+    h.querySelector("span").textContent=eps.length+(eps.length===1?" episódio":" episódios");
+    const l=document.createElement("div");l.className="geps";eps.forEach(e=>l.appendChild(card(e)));
+    h.onclick=()=>l.classList.toggle("on");box.append(h,l)});
+  $("gmsg").textContent=gs.length+" convidados e pesquisadores citados nos episódios · toque para ver os episódios";
+}
+// ===== Filtros do mapa =====
+let mcat="todos";
+function mapMatch(e){return(mcat==="todos"||e.cat===mcat)&&(!$("mdec").value||String(e.dec)===$("mdec").value)&&(!$("mtype").value||e.types.includes($("mtype").value))}
+function mapChips(){const c=$("mchips");c.innerHTML="";[["todos","Todos"],["br","🇧🇷 Brasil"],["intl","🌎 Internacional"],["conversas","🎙️ Bate-papos"],["especiais","📼 Especiais"],["temas","🧠 Temas"]].forEach(([k,l])=>{
+  const b=document.createElement("button");b.className="chip"+(k===mcat?" on":"");b.textContent=l;b.onclick=()=>{mcat=k;mapChips();applyMapFilter()};c.appendChild(b)})}
+function applyMapFilter(){let n=0;pinEls.forEach(c=>{const ok=mapMatch(c._ep);c.style.display=ok?"":"none";if(ok)n++});$("mcount").textContent=n+" no mapa";$("pick").innerHTML="";$("tip").style.display="none"}
+const decs=[...new Set(FALLBACK.filter(e=>e.dec&&e.pin).map(e=>e.dec))].sort((a,b)=>a-b);
+fillSel("mdec","Época: todas",decs.map(d=>[String(d),decLabel(d)]));fillSel("mtype","Tipo: todos",TYPES.map(t=>[t[0],t[1]]));
+$("mdec").onchange=applyMapFilter;$("mtype").onchange=applyMapFilter;mapChips();
+// ===== Geografia real (carregada sob demanda; se falhar, fica o contorno simplificado) =====
+function ringPath(r){let d="",prev=null;for(const[lo,la]of r){const cmd=(prev===null||Math.abs(lo-prev)>180)?"M":"L";d+=cmd+X(lo).toFixed(2)+","+Y(la).toFixed(2);prev=lo}return d+"Z"}
+function simplify(r,t){const o=[r[0]];for(let i=1;i<r.length-1;i++){const p=o[o.length-1];if(Math.abs(r[i][0]-p[0])+Math.abs(r[i][1]-p[1])>t)o.push(r[i])}o.push(r[r.length-1]);return o}
+function topoFeatures(topo,name){
+  const{scale:[sx,sy],translate:[tx,ty]}=topo.transform;
+  const arcs=topo.arcs.map(a=>{let x=0,y=0;return a.map(([dx,dy])=>{x+=dx;y+=dy;return[x*sx+tx,y*sy+ty]})});
+  const arc=i=>i<0?arcs[~i].slice().reverse():arcs[i];
+  const ring=ids=>{const out=[];ids.forEach((id,k)=>{const a=arc(id);out.push(...(k?a.slice(1):a))});return out};
+  return topo.objects[name].geometries.map(g=>g.type==="Polygon"?g.arcs.map(ring):g.type==="MultiPolygon"?g.arcs.flatMap(p=>p.map(ring)):[]);
+}
+let geoLoaded=false;
+async function loadRealGeo(){
+  if(geoLoaded||!INPAGE)return;geoLoaded=true;
+  try{
+    const topo=await(await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")).json();
+    const rings=topoFeatures(topo,"countries").flat();
+    const land=$("landg");land.innerHTML="";
+    el("path",{d:rings.map(ringPath).join(""),fill:"#1e2c3a",stroke:"#33475c","stroke-width":.3,"class":"ln","stroke-linejoin":"round"},land);
+  }catch(x){console.log("mundo",x)}
+  try{
+    const gj=await(await fetch("https://cdn.jsdelivr.net/gh/codeforgermany/click_that_hood@main/public/data/brazil-states.geojson")).json();
+    const sg=$("statesg");sg.innerHTML="";let d="";
+    gj.features.forEach(f=>{const g=f.geometry,polys=g.type==="Polygon"?[g.coordinates]:g.coordinates;let big=null,bs=0;
+      polys.forEach(pl=>pl.forEach(r=>{const rr=simplify(r,.04);d+=ringPath(rr);if(rr.length>bs){bs=rr.length;big=rr}}));
+      if(big&&f.properties.sigla){let mx=1e9,Mx=-1e9,my=1e9,My=-1e9;big.forEach(([a,b])=>{mx=Math.min(mx,a);Mx=Math.max(Mx,a);my=Math.min(my,b);My=Math.max(My,b)});
+        const t=el("text",{x:X((mx+Mx)/2),y:Y((my+My)/2),"class":"uf"},sg);t.textContent=f.properties.sigla}});
+    el("path",{d,fill:"none",stroke:"#3f5a73","stroke-width":.25,"class":"ln"},sg);
+    $("brb")&&$("brb").remove();setVB();
+  }catch(x){console.log("estados",x)}
+}
+$("tTime").onclick=()=>showView("time");$("tGuest").onclick=()=>showView("guest");$("tList").onclick=()=>showView("list");$("tMap").onclick=()=>showView("map");
 chips();renderCont();render();
 </script>
 </body>
