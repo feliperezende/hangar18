@@ -76,8 +76,8 @@ button.s{background:var(--card);color:var(--fg);border:1px solid var(--line);bor
 #dnow{font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
 .dseek{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:12px;font-variant-numeric:tabular-nums;margin-top:4px}
 .dseek input{flex:1;accent-color:var(--acc)}
-.dctl{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:6px}
-.dctl button{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;cursor:pointer}
+.dctl{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:6px}
+.dctl button{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:8px 9px;font-size:13px;cursor:pointer;white-space:nowrap}
 .dctl .big{background:var(--acc);color:#04210f;border:0;width:52px;height:52px;border-radius:50%;font-size:20px}
 .sub{display:inline-block;margin-top:8px;font-size:12px;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 10px}
 .prog{height:3px;background:var(--line);border-radius:2px;margin-top:6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--acc)}
@@ -129,7 +129,7 @@ button.s{background:var(--card);color:var(--fg);border:1px solid var(--line);bor
 <div id="dock"><div class="in">
   <div id="dnow"></div>
   <div class="dseek"><span id="dcur">0:00</span><input id="dseek" type="range" min="0" max="1000" value="0"><span id="ddur">0:00</span></div>
-  <div class="dctl"><button id="db15">⟲ 15</button><button id="dplay" class="big">❚❚</button><button id="df30">30 ⟳</button><button id="dspd">1×</button><button id="dnext">⏭</button></div>
+  <div class="dctl"><button id="db15">⟲ 15</button><button id="dplay" class="big">❚❚</button><button id="df30">30 ⟳</button><button id="dspd">1×</button><button id="dnext">⏭</button><button id="dsleep" title="Timer para dormir">💤</button></div>
 </div></div>
 <audio id="au" preload="metadata"></audio>
 <div id="modal"><div class="sheet" id="sheet"></div></div>
@@ -417,6 +417,14 @@ if(INPAGE){
   au.ontimeupdate=()=>{$("dcur").textContent=clk(au.currentTime);$("ddur").textContent=clk(au.duration);
     if(au.duration)$("dseek").value=au.currentTime/au.duration*1000;
     if(curEp&&Date.now()-lastSave>4000){lastSave=Date.now();pos[curEp.url]=au.currentTime;save("h18pos",pos)}};
+
+  // ===== Sleep timer: 💤 alterna entre desligado, 30, 35, 40 e 45 min =====
+  const SL=[0,30,35,40,45];let si2=0,sleepAt=0;
+  const slBtn=$("dsleep");
+  const slShow=()=>{if(!sleepAt){slBtn.textContent="💤";slBtn.style.borderColor="";return}
+    const r=Math.max(0,Math.ceil((sleepAt-Date.now())/60000));slBtn.textContent="💤 "+r+"m";slBtn.style.borderColor="var(--acc)"};
+  slBtn.onclick=()=>{si2=(si2+1)%SL.length;sleepAt=SL[si2]?Date.now()+SL[si2]*60000:0;slShow()};
+  setInterval(()=>{if(!sleepAt)return;if(Date.now()>=sleepAt){au.pause();sleepAt=0;si2=0;slShow();$("dnow").textContent="💤 Timer encerrado · "+(curEp?curEp.title:"")}else slShow()},5000);
   au.onended=()=>{if(!curEp)return;pos[curEp.url]=0;save("h18pos",pos);$("dplay").textContent="▶";const n=nextOf(curEp);$("dnow").textContent="✓ Terminou: "+curEp.title+(n?" · ⏭ para o próximo":"");};
   au.onerror=()=>{$("dnow").textContent="Erro ao carregar o áudio: "+(curEp?curEp.title:"")};
 }
