@@ -417,7 +417,7 @@ if(INPAGE){
   au.ontimeupdate=()=>{$("dcur").textContent=clk(au.currentTime);$("ddur").textContent=clk(au.duration);
     if(au.duration)$("dseek").value=au.currentTime/au.duration*1000;
     if(curEp&&Date.now()-lastSave>4000){lastSave=Date.now();pos[curEp.url]=au.currentTime;save("h18pos",pos)}};
-  au.onended=()=>{if(!curEp)return;pos[curEp.url]=0;save("h18pos",pos);const n=nextOf(curEp);if(n){markOpen(n[0]);playEp(n[0])}};
+  au.onended=()=>{if(!curEp)return;pos[curEp.url]=0;save("h18pos",pos);$("dplay").textContent="▶";const n=nextOf(curEp);$("dnow").textContent="✓ Terminou: "+curEp.title+(n?" · ⏭ para o próximo":"");};
   au.onerror=()=>{$("dnow").textContent="Erro ao carregar o áudio: "+(curEp?curEp.title:"")};
 }
 
