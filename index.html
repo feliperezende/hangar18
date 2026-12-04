@@ -105,11 +105,41 @@ button.s{background:var(--card);color:var(--fg);border:1px solid var(--line);bor
 .gh b{flex:1}.gh span{color:var(--mut);font-size:12px}
 .geps{margin:-2px 0 12px 14px;border-left:2px solid var(--line);padding-left:10px;display:none}.geps.on{display:block}
 .uf{font:600 1.2px system-ui;fill:#6c8299;text-anchor:middle;pointer-events:none}
+
+/* ===== Animações ===== */
+html{scroll-behavior:smooth}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes sheetUp{from{transform:translateY(100%)}to{transform:none}}
+@keyframes sheetDown{from{transform:none}to{transform:translateY(100%)}}
+@keyframes popIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes fadeOut{from{opacity:1}to{opacity:0}}
+@keyframes dockUp{from{transform:translateY(110%)}to{transform:none}}
+.ep,.cc,.gh,.dech{animation:fadeUp .35s cubic-bezier(.2,.7,.2,1) both}
+#listv,#timev,#mapv,#guestv,#pick{animation:fadeIn .25s ease both}
+#modal.on{animation:fadeIn .22s ease both}
+#modal.on .sheet{animation:sheetUp .32s cubic-bezier(.2,.8,.2,1) both}
+#modal.closing{animation:fadeOut .2s ease both}
+#modal.closing .sheet{animation:sheetDown .22s cubic-bezier(.4,0,1,1) both}
+@media(min-width:700px){#modal.on .sheet{animation:popIn .25s cubic-bezier(.2,.8,.2,1) both}#modal.closing .sheet{animation:fadeOut .18s ease both}}
+#dock.on{animation:dockUp .35s cubic-bezier(.2,.8,.2,1) both}
+.geps.on{animation:fadeUp .3s ease both}
+.mcover{opacity:0;transition:opacity .4s ease}.mcover.ld{opacity:1}
+.logo img{opacity:0;transition:opacity .4s ease}.logo img.ld{opacity:1}
+button,.chip,.tab,a.pl,.cc a,.play,.nextp,.sub,.lk a,.rel div,.gh,.ep{transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .15s ease,opacity .2s ease,box-shadow .2s ease}
+button:active,.chip:active,.tab:active,a.pl:active,.cc a:active,.play:active,.nextp:active,.lk a:active,.rel div:active,.gh:active{transform:scale(.95)}
+.ep:active{transform:scale(.99)}
+.noanim .ep,.noanim .ctitle,.noanim .dech{animation:none}
+.prog i{transition:width .6s ease}
+.dseek input{transition:none}
+#tip{animation:fadeIn .2s ease both}
+#map circle{transition:r .2s ease,stroke .2s ease}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo"><img src="https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large" alt="Hangar 18" onerror="this.parentNode.textContent='🛸'"></div>
+  <div class="logo"><img src="https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large" alt="Hangar 18" onload="this.classList.add('ld')" onerror="this.parentNode.textContent='🛸'"></div>
   <div><h1>Hangar 18</h1><p id="sub1">▶ abre o MP3 original, sem anúncios · toque no título para ver detalhes</p><a class="sub" id="feedlink" href="feed.xml" style="display:none">📡 Assinar no app de podcast (feed RSS)</a></div>
 </header>
 <div class="wrap">
@@ -237,13 +267,14 @@ function chips(){
   });
 }
 function render(){
+  const _sig=[cat,$("q").value,$("ltype").value,asc].join("|");const _quiet=_sig===window._lastSig;window._lastSig=_sig;$("list").classList.toggle("noanim",_quiet);
   const q=$("q").value.toLowerCase(),list=$("list");list.innerHTML="";
   if(cat==="series"){let n=0;Object.keys(SER).forEach(k=>{const eps=SER[k].filter(e=>!q||e.title.toLowerCase().includes(q)||k.toLowerCase().includes(q));if(!eps.length)return;
     const h=document.createElement("div");h.className="ctitle";const done=SER[k].filter(e=>seen[e.url]).length;h.textContent="📚 "+k+" · "+done+"/"+SER[k].length+" ouvidos";list.appendChild(h);
     eps.forEach(e=>{list.appendChild(card(e));n++})});$("msg").textContent=Object.keys(SER).length+" séries · "+n+" episódios";return}
   const ty=$("ltype").value;const arr=FALLBACK.filter(e=>(cat==="todos"||(cat==="fav"?favs[e.url]:e.cat===cat))&&(!ty||e.types.includes(ty))&&(!q||e.title.toLowerCase().includes(q)))
     .sort((a,b)=>asc?a.date-b.date:b.date-a.date);
-  arr.forEach(e=>list.appendChild(card(e)));
+  arr.forEach((e,i)=>{const c=card(e);c.style.animationDelay=Math.min(i,10)*28+"ms";list.appendChild(c)});
   $("msg").textContent=arr.length+" episódios";
 }
 function card(e){
@@ -275,7 +306,7 @@ function openModal(e){
   const sh=$("sheet");sh.innerHTML="";
   const x=document.createElement("button");x.className="x";x.textContent="✕";x.onclick=closeModal;sh.appendChild(x);
   const tag=document.createElement("div");tag.className="tag";tag.textContent=LABEL[e.cat];sh.appendChild(tag);
-  const im=document.createElement("img");im.className="mcover";im.loading="lazy";im.alt="";im.src=cover(e,"Large");im.onerror=()=>im.remove();sh.appendChild(im);
+  const im=document.createElement("img");im.className="mcover";im.loading="lazy";im.alt="";im.onload=()=>im.classList.add("ld");im.src=cover(e,"Large");im.onerror=()=>im.remove();sh.appendChild(im);
   const h=document.createElement("h2");h.textContent=e.title;sh.appendChild(h);
   const meta=document.createElement("div");meta.className="meta";
   meta.textContent=e.date.toLocaleDateString("pt-BR",{timeZone:"UTC",day:"2-digit",month:"long",year:"numeric"})+" · "+fmt(e.dur)+(e.pin?" · 📍 "+e.pin[2]:"")+(e.dec?" · 🕰️ "+(e.dec<1900?"caso do século XIX":"caso dos "+decLabel(e.dec).toLowerCase()):"");sh.appendChild(meta);
@@ -298,9 +329,9 @@ function openModal(e){
   const lk=document.createElement("div");lk.className="lk";
   links(e).forEach(([l,u])=>{const y=document.createElement("a");y.href=u;y.rel="noreferrer";y.textContent=l;lk.appendChild(y)});sh.appendChild(lk);
   const sm=document.createElement("div");sm.className="small";sm.textContent="Resumo baseado na descrição original do episódio.";sh.appendChild(sm);
-  $("modal").classList.add("on");document.body.style.overflow="hidden";
+  $("modal").classList.remove("closing");$("modal").classList.add("on");$("sheet").scrollTop=0;document.body.style.overflow="hidden";
 }
-function closeModal(){$("modal").classList.remove("on");document.body.style.overflow="";if($("listv").style.display!=="none")render();else if($("timev").style.display!=="none")renderTime()}
+function closeModal(){const m=$("modal");if(!m.classList.contains("on")||m.classList.contains("closing"))return;m.classList.add("closing");setTimeout(()=>{m.classList.remove("on","closing")},210);document.body.style.overflow="";if($("listv").style.display!=="none")render();else if($("timev").style.display!=="none")renderTime(true)}
 $("modal").addEventListener("click",ev=>{if(ev.target.id==="modal")closeModal()});
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape")closeModal()});
 $("q").oninput=render;
@@ -457,8 +488,8 @@ function related(e){
     if(why)out.push([x,why])});
   return out.sort((a,b)=>a[0].date-b[0].date).slice(0,6);
 }
-function renderTime(){
-  const box=$("tlist");box.innerHTML="";
+function renderTime(quiet){
+  const box=$("tlist");box.innerHTML="";box.classList.toggle("noanim",!!quiet);
   const ds=FALLBACK.filter(e=>e.dec).sort((a,b)=>a.dec-b.dec||a.date-b.date);
   let curD=null;
   ds.forEach(e=>{if(e.dec!==curD){curD=e.dec;const h=document.createElement("div");h.className="dech";
