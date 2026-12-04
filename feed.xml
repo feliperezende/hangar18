@@ -6,6 +6,8 @@
     <atom:link href="https://feliperezende.github.io/hangar18/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Feed pessoal do podcast Hangar 18, de Cristiano Zoucas e Fernando Ribas, apontando para os arquivos de áudio originais hospedados na Omny. Uso pessoal.</description>
     <language>pt-br</language>
+    <itunes:image href="https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large"/>
+    <image><url>https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large</url><title>Hangar 18 (sem anúncios)</title><link>https://feliperezende.github.io/hangar18/</link></image>
     <itunes:author>Cristiano Zoucas e Fernando Ribas</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"/>
@@ -16,6 +18,7 @@
       <pubDate>Mon, 27 Jun 2022 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-522e5e80-51e9-44b7-9fbb-b218012e40c7</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/522e5e80-51e9-44b7-9fbb-b218012e40c7/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/522e5e80-51e9-44b7-9fbb-b218012e40c7/image.jpg?size=Large"/>
       <itunes:duration>442</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -25,6 +28,7 @@
       <pubDate>Fri, 11 Mar 2022 12:01:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-a523324c-6667-4640-b573-b218012e438f</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a523324c-6667-4640-b573-b218012e438f/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a523324c-6667-4640-b573-b218012e438f/image.jpg?size=Large"/>
       <itunes:duration>4704</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -34,6 +38,7 @@
       <pubDate>Fri, 04 Mar 2022 12:02:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-269bec5f-585d-4474-838d-b218012e42e8</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/269bec5f-585d-4474-838d-b218012e42e8/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/269bec5f-585d-4474-838d-b218012e42e8/image.jpg?size=Large"/>
       <itunes:duration>4496</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -43,6 +48,7 @@
       <pubDate>Fri, 25 Feb 2022 12:03:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-790fd23f-346d-44ac-9094-b218012e4467</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/790fd23f-346d-44ac-9094-b218012e4467/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/790fd23f-346d-44ac-9094-b218012e4467/image.jpg?size=Large"/>
       <itunes:duration>6955</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -52,6 +58,7 @@
       <pubDate>Fri, 18 Feb 2022 12:04:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-19fcf55d-d3b7-4f1b-a666-b218012e4310</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/19fcf55d-d3b7-4f1b-a666-b218012e4310/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/19fcf55d-d3b7-4f1b-a666-b218012e4310/image.jpg?size=Large"/>
       <itunes:duration>4691</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -61,6 +68,7 @@
       <pubDate>Fri, 11 Feb 2022 12:05:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-f5afbdf3-b11c-46eb-9d08-b218012e43e8</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f5afbdf3-b11c-46eb-9d08-b218012e43e8/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f5afbdf3-b11c-46eb-9d08-b218012e43e8/image.jpg?size=Large"/>
       <itunes:duration>5949</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -70,6 +78,7 @@
       <pubDate>Fri, 04 Feb 2022 12:06:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-04f785cd-88cc-4e50-8186-b218012e4457</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/04f785cd-88cc-4e50-8186-b218012e4457/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/04f785cd-88cc-4e50-8186-b218012e4457/image.jpg?size=Large"/>
       <itunes:duration>5817</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -79,6 +88,7 @@
       <pubDate>Fri, 28 Jan 2022 12:07:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-e704fdae-03e7-468f-9355-b218012e5f13</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e704fdae-03e7-468f-9355-b218012e5f13/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e704fdae-03e7-468f-9355-b218012e5f13/image.jpg?size=Large"/>
       <itunes:duration>7771</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -88,6 +98,7 @@
       <pubDate>Thu, 20 Jan 2022 12:08:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-57f52e7f-aa1a-433f-a7d0-b218012e5dda</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/57f52e7f-aa1a-433f-a7d0-b218012e5dda/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/57f52e7f-aa1a-433f-a7d0-b218012e5dda/image.jpg?size=Large"/>
       <itunes:duration>5751</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -97,6 +108,7 @@
       <pubDate>Thu, 13 Jan 2022 12:09:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-a277c544-59e4-46cb-8f20-b218012e5d3b</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a277c544-59e4-46cb-8f20-b218012e5d3b/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a277c544-59e4-46cb-8f20-b218012e5d3b/image.jpg?size=Large"/>
       <itunes:duration>4464</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -106,6 +118,7 @@
       <pubDate>Thu, 06 Jan 2022 12:10:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-26779500-7324-4355-9f25-b218012e5cd4</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/26779500-7324-4355-9f25-b218012e5cd4/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/26779500-7324-4355-9f25-b218012e5cd4/image.jpg?size=Large"/>
       <itunes:duration>4259</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -115,6 +128,7 @@
       <pubDate>Thu, 30 Dec 2021 12:11:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-059d8274-b392-491f-b394-b218012e5d75</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/059d8274-b392-491f-b394-b218012e5d75/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/059d8274-b392-491f-b394-b218012e5d75/image.jpg?size=Large"/>
       <itunes:duration>4645</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -124,6 +138,7 @@
       <pubDate>Thu, 23 Dec 2021 12:12:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-af0220f4-31c4-44de-9ed2-b218012e5e4e</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/af0220f4-31c4-44de-9ed2-b218012e5e4e/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/af0220f4-31c4-44de-9ed2-b218012e5e4e/image.jpg?size=Large"/>
       <itunes:duration>6326</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -133,6 +148,7 @@
       <pubDate>Fri, 17 Dec 2021 12:13:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-50663693-2203-41fa-a37d-b218012e5e1e</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/50663693-2203-41fa-a37d-b218012e5e1e/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/50663693-2203-41fa-a37d-b218012e5e1e/image.jpg?size=Large"/>
       <itunes:duration>5761</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -142,6 +158,7 @@
       <pubDate>Fri, 10 Dec 2021 12:14:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-5075d077-c018-4c82-bb83-b218012f0c94</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/5075d077-c018-4c82-bb83-b218012f0c94/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/5075d077-c018-4c82-bb83-b218012f0c94/image.jpg?size=Large"/>
       <itunes:duration>4247</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -151,6 +168,7 @@
       <pubDate>Thu, 25 Nov 2021 12:15:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-31ce0127-b9f0-48da-8ba6-b218012f0bdb</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/31ce0127-b9f0-48da-8ba6-b218012f0bdb/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/31ce0127-b9f0-48da-8ba6-b218012f0bdb/image.jpg?size=Large"/>
       <itunes:duration>3242</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -160,6 +178,7 @@
       <pubDate>Thu, 18 Nov 2021 12:16:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-538f594b-60a3-437a-9dea-b218012f0c9a</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/538f594b-60a3-437a-9dea-b218012f0c9a/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/538f594b-60a3-437a-9dea-b218012f0c9a/image.jpg?size=Large"/>
       <itunes:duration>3854</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -169,6 +188,7 @@
       <pubDate>Thu, 11 Nov 2021 12:17:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-b6cdf2ab-e08c-4229-8025-b218012f0d3a</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/b6cdf2ab-e08c-4229-8025-b218012f0d3a/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/b6cdf2ab-e08c-4229-8025-b218012f0d3a/image.jpg?size=Large"/>
       <itunes:duration>5132</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -178,6 +198,7 @@
       <pubDate>Thu, 04 Nov 2021 12:18:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-52c193b6-f9b5-4c66-867b-b218012f0e4f</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/52c193b6-f9b5-4c66-867b-b218012f0e4f/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/52c193b6-f9b5-4c66-867b-b218012f0e4f/image.jpg?size=Large"/>
       <itunes:duration>6338</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -187,6 +208,7 @@
       <pubDate>Thu, 28 Oct 2021 12:19:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-a3115e14-227a-4934-bed3-b218012f0e34</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a3115e14-227a-4934-bed3-b218012f0e34/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a3115e14-227a-4934-bed3-b218012f0e34/image.jpg?size=Large"/>
       <itunes:duration>6670</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -196,6 +218,7 @@
       <pubDate>Thu, 21 Oct 2021 12:20:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-075b7056-f8bd-4780-85c2-b218012f0cf0</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/075b7056-f8bd-4780-85c2-b218012f0cf0/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/075b7056-f8bd-4780-85c2-b218012f0cf0/image.jpg?size=Large"/>
       <itunes:duration>4398</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -205,6 +228,7 @@
       <pubDate>Fri, 15 Oct 2021 12:21:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-2a14f44e-3ecf-49e3-a154-b218012f1e73</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/2a14f44e-3ecf-49e3-a154-b218012f1e73/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/2a14f44e-3ecf-49e3-a154-b218012f1e73/image.jpg?size=Large"/>
       <itunes:duration>5282</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -214,6 +238,7 @@
       <pubDate>Thu, 07 Oct 2021 12:22:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-e8e46691-4578-4da3-b53c-b218012f1d1f</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e8e46691-4578-4da3-b53c-b218012f1d1f/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e8e46691-4578-4da3-b53c-b218012f1d1f/image.jpg?size=Large"/>
       <itunes:duration>3797</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -223,6 +248,7 @@
       <pubDate>Thu, 30 Sep 2021 12:23:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-d5dc911f-55b3-427d-9beb-b218012f1e4c</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d5dc911f-55b3-427d-9beb-b218012f1e4c/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d5dc911f-55b3-427d-9beb-b218012f1e4c/image.jpg?size=Large"/>
       <itunes:duration>5918</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -232,6 +258,7 @@
       <pubDate>Thu, 23 Sep 2021 12:24:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-c0efcd39-c5e0-41ae-bd8c-b218012f1ea1</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/c0efcd39-c5e0-41ae-bd8c-b218012f1ea1/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/c0efcd39-c5e0-41ae-bd8c-b218012f1ea1/image.jpg?size=Large"/>
       <itunes:duration>5723</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -241,6 +268,7 @@
       <pubDate>Thu, 16 Sep 2021 12:25:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-56855843-5a08-4b1f-a831-b218012f1cf3</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/56855843-5a08-4b1f-a831-b218012f1cf3/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/56855843-5a08-4b1f-a831-b218012f1cf3/image.jpg?size=Large"/>
       <itunes:duration>3751</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -250,6 +278,7 @@
       <pubDate>Thu, 09 Sep 2021 12:26:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-76a7afdb-fefb-4fa3-bd35-b218012f1dbc</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/76a7afdb-fefb-4fa3-bd35-b218012f1dbc/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/76a7afdb-fefb-4fa3-bd35-b218012f1dbc/image.jpg?size=Large"/>
       <itunes:duration>4333</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -259,6 +288,7 @@
       <pubDate>Thu, 02 Sep 2021 12:27:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-36dce180-98e2-49f6-b7be-b218012f1cc4</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/36dce180-98e2-49f6-b7be-b218012f1cc4/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/36dce180-98e2-49f6-b7be-b218012f1cc4/image.jpg?size=Large"/>
       <itunes:duration>3215</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -268,6 +298,7 @@
       <pubDate>Thu, 26 Aug 2021 12:28:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-ef0033c2-0199-40e9-a402-b218012f3142</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ef0033c2-0199-40e9-a402-b218012f3142/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ef0033c2-0199-40e9-a402-b218012f3142/image.jpg?size=Large"/>
       <itunes:duration>3578</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -277,6 +308,7 @@
       <pubDate>Thu, 19 Aug 2021 12:29:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-48e63a77-bdf0-4b3f-8043-b218012f462b</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/48e63a77-bdf0-4b3f-8043-b218012f462b/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/48e63a77-bdf0-4b3f-8043-b218012f462b/image.jpg?size=Large"/>
       <itunes:duration>4195</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -286,6 +318,7 @@
       <pubDate>Thu, 12 Aug 2021 12:30:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-e2c9b2ce-618a-4429-aa49-b218012f487e</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e2c9b2ce-618a-4429-aa49-b218012f487e/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e2c9b2ce-618a-4429-aa49-b218012f487e/image.jpg?size=Large"/>
       <itunes:duration>3747</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -295,6 +328,7 @@
       <pubDate>Thu, 05 Aug 2021 12:31:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-53cdad45-b399-4698-93db-b218012f4b49</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/53cdad45-b399-4698-93db-b218012f4b49/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/53cdad45-b399-4698-93db-b218012f4b49/image.jpg?size=Large"/>
       <itunes:duration>4868</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -304,6 +338,7 @@
       <pubDate>Thu, 29 Jul 2021 12:32:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-fbcd6bfa-2ebc-40c4-a393-b218012f4c6d</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/fbcd6bfa-2ebc-40c4-a393-b218012f4c6d/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/fbcd6bfa-2ebc-40c4-a393-b218012f4c6d/image.jpg?size=Large"/>
       <itunes:duration>4446</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -313,6 +348,7 @@
       <pubDate>Thu, 22 Jul 2021 12:33:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-a1ed1de3-33f0-4b9b-b88d-b218012f4cee</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a1ed1de3-33f0-4b9b-b88d-b218012f4cee/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a1ed1de3-33f0-4b9b-b88d-b218012f4cee/image.jpg?size=Large"/>
       <itunes:duration>4692</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -322,6 +358,7 @@
       <pubDate>Thu, 15 Jul 2021 12:34:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-6bcd6f33-dd56-451a-a454-b218012f5637</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/6bcd6f33-dd56-451a-a454-b218012f5637/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/6bcd6f33-dd56-451a-a454-b218012f5637/image.jpg?size=Large"/>
       <itunes:duration>5317</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -331,6 +368,7 @@
       <pubDate>Thu, 08 Jul 2021 12:35:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-42145b09-f53e-4e9a-912a-b218012f6571</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/42145b09-f53e-4e9a-912a-b218012f6571/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/42145b09-f53e-4e9a-912a-b218012f6571/image.jpg?size=Large"/>
       <itunes:duration>4508</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -340,6 +378,7 @@
       <pubDate>Fri, 12 Feb 2021 12:36:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-77c59501-74cf-42d8-8409-b218012f73d0</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/77c59501-74cf-42d8-8409-b218012f73d0/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/77c59501-74cf-42d8-8409-b218012f73d0/image.jpg?size=Large"/>
       <itunes:duration>7657</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -349,6 +388,7 @@
       <pubDate>Fri, 05 Feb 2021 12:37:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-8cab3030-3e34-4aa9-b21d-b218012f6dbc</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/8cab3030-3e34-4aa9-b21d-b218012f6dbc/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/8cab3030-3e34-4aa9-b21d-b218012f6dbc/image.jpg?size=Large"/>
       <itunes:duration>5406</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -358,6 +398,7 @@
       <pubDate>Thu, 28 Jan 2021 12:38:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-3364a658-c8f7-482c-8e58-b218012f989e</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/3364a658-c8f7-482c-8e58-b218012f989e/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/3364a658-c8f7-482c-8e58-b218012f989e/image.jpg?size=Large"/>
       <itunes:duration>6462</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -367,6 +408,7 @@
       <pubDate>Wed, 20 Jan 2021 12:39:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-ce7f91b9-8234-4345-832c-b218012faa98</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ce7f91b9-8234-4345-832c-b218012faa98/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ce7f91b9-8234-4345-832c-b218012faa98/image.jpg?size=Large"/>
       <itunes:duration>7359</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -376,6 +418,7 @@
       <pubDate>Thu, 07 Jan 2021 12:40:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-03b62f4d-6a6f-40d3-b98b-b218012fb58a</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/03b62f4d-6a6f-40d3-b98b-b218012fb58a/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/03b62f4d-6a6f-40d3-b98b-b218012fb58a/image.jpg?size=Large"/>
       <itunes:duration>4335</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -385,6 +428,7 @@
       <pubDate>Thu, 31 Dec 2020 12:41:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-9f58a4e1-964f-4c7f-8fa1-b218012fc4a8</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/9f58a4e1-964f-4c7f-8fa1-b218012fc4a8/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/9f58a4e1-964f-4c7f-8fa1-b218012fc4a8/image.jpg?size=Large"/>
       <itunes:duration>5464</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -394,6 +438,7 @@
       <pubDate>Thu, 24 Dec 2020 12:42:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-0289a9d3-1eb4-4ca7-a72e-b218012fcb8c</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/0289a9d3-1eb4-4ca7-a72e-b218012fcb8c/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/0289a9d3-1eb4-4ca7-a72e-b218012fcb8c/image.jpg?size=Large"/>
       <itunes:duration>5396</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -403,6 +448,7 @@
       <pubDate>Thu, 17 Dec 2020 12:43:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-c8c2a3fd-ab46-453b-bdf4-b218012fdce0</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/c8c2a3fd-ab46-453b-bdf4-b218012fdce0/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/c8c2a3fd-ab46-453b-bdf4-b218012fdce0/image.jpg?size=Large"/>
       <itunes:duration>4103</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -412,6 +458,7 @@
       <pubDate>Thu, 10 Dec 2020 12:44:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-b5613bdb-7998-45e0-a016-b218012fea93</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/b5613bdb-7998-45e0-a016-b218012fea93/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/b5613bdb-7998-45e0-a016-b218012fea93/image.jpg?size=Large"/>
       <itunes:duration>4881</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -421,6 +468,7 @@
       <pubDate>Thu, 03 Dec 2020 12:45:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-445556b7-5959-4978-83a5-b218012ff133</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/445556b7-5959-4978-83a5-b218012ff133/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/445556b7-5959-4978-83a5-b218012ff133/image.jpg?size=Large"/>
       <itunes:duration>4239</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -430,6 +478,7 @@
       <pubDate>Thu, 26 Nov 2020 12:46:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-ea81eeb7-542e-4f46-aa6b-b218012ff1b6</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ea81eeb7-542e-4f46-aa6b-b218012ff1b6/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ea81eeb7-542e-4f46-aa6b-b218012ff1b6/image.jpg?size=Large"/>
       <itunes:duration>4072</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -439,6 +488,7 @@
       <pubDate>Thu, 19 Nov 2020 12:47:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-ea4dbdbb-e011-4ab5-988b-b218012ff564</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ea4dbdbb-e011-4ab5-988b-b218012ff564/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ea4dbdbb-e011-4ab5-988b-b218012ff564/image.jpg?size=Large"/>
       <itunes:duration>4486</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -448,6 +498,7 @@
       <pubDate>Thu, 12 Nov 2020 12:48:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-69e6eea4-f55c-4bf1-b833-b218012ffcfc</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/69e6eea4-f55c-4bf1-b833-b218012ffcfc/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/69e6eea4-f55c-4bf1-b833-b218012ffcfc/image.jpg?size=Large"/>
       <itunes:duration>5668</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -457,6 +508,7 @@
       <pubDate>Thu, 05 Nov 2020 12:49:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-055cfabd-d132-48bf-84e0-b21801300753</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/055cfabd-d132-48bf-84e0-b21801300753/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/055cfabd-d132-48bf-84e0-b21801300753/image.jpg?size=Large"/>
       <itunes:duration>4460</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -466,6 +518,7 @@
       <pubDate>Thu, 29 Oct 2020 12:50:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-838ac0c5-ce65-465d-b78d-b21801300aba</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/838ac0c5-ce65-465d-b78d-b21801300aba/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/838ac0c5-ce65-465d-b78d-b21801300aba/image.jpg?size=Large"/>
       <itunes:duration>5627</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -475,6 +528,7 @@
       <pubDate>Fri, 23 Oct 2020 12:51:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-f9d66cc7-6874-48ad-85f6-b21801300db5</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f9d66cc7-6874-48ad-85f6-b21801300db5/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f9d66cc7-6874-48ad-85f6-b21801300db5/image.jpg?size=Large"/>
       <itunes:duration>4348</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -484,6 +538,7 @@
       <pubDate>Thu, 15 Oct 2020 12:52:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-893be349-4a22-4ddd-bef2-b218013010b5</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/893be349-4a22-4ddd-bef2-b218013010b5/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/893be349-4a22-4ddd-bef2-b218013010b5/image.jpg?size=Large"/>
       <itunes:duration>6130</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -493,6 +548,7 @@
       <pubDate>Thu, 08 Oct 2020 12:53:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-3afde038-c651-40a7-a232-b21801301dfe</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/3afde038-c651-40a7-a232-b21801301dfe/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/3afde038-c651-40a7-a232-b21801301dfe/image.jpg?size=Large"/>
       <itunes:duration>3861</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -502,6 +558,7 @@
       <pubDate>Sat, 03 Oct 2020 12:54:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-f8792718-58e5-44f8-aaff-b21801301ff9</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f8792718-58e5-44f8-aaff-b21801301ff9/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f8792718-58e5-44f8-aaff-b21801301ff9/image.jpg?size=Large"/>
       <itunes:duration>163</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -511,6 +568,7 @@
       <pubDate>Thu, 01 Oct 2020 12:55:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-654263c9-1c53-456e-8ced-b218013028c8</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/654263c9-1c53-456e-8ced-b218013028c8/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/654263c9-1c53-456e-8ced-b218013028c8/image.jpg?size=Large"/>
       <itunes:duration>6422</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -520,6 +578,7 @@
       <pubDate>Thu, 24 Sep 2020 12:56:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-79c362d2-0f01-4521-8383-b21801302dae</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/79c362d2-0f01-4521-8383-b21801302dae/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/79c362d2-0f01-4521-8383-b21801302dae/image.jpg?size=Large"/>
       <itunes:duration>3687</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -529,6 +588,7 @@
       <pubDate>Thu, 17 Sep 2020 12:57:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-a9137aa1-4a7f-4943-bfd5-b21801303962</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a9137aa1-4a7f-4943-bfd5-b21801303962/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a9137aa1-4a7f-4943-bfd5-b21801303962/image.jpg?size=Large"/>
       <itunes:duration>5760</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -538,6 +598,7 @@
       <pubDate>Thu, 10 Sep 2020 12:58:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-3f59550e-315d-4864-a206-b21801303b4a</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/3f59550e-315d-4864-a206-b21801303b4a/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/3f59550e-315d-4864-a206-b21801303b4a/image.jpg?size=Large"/>
       <itunes:duration>5540</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -547,6 +608,7 @@
       <pubDate>Thu, 03 Sep 2020 12:59:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-1b3617e8-88a4-442e-bcb1-b21801303a1b</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/1b3617e8-88a4-442e-bcb1-b21801303a1b/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/1b3617e8-88a4-442e-bcb1-b21801303a1b/image.jpg?size=Large"/>
       <itunes:duration>5555</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -556,6 +618,7 @@
       <pubDate>Thu, 27 Aug 2020 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-319cde17-86fe-4e46-b671-b218013056c1</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/319cde17-86fe-4e46-b671-b218013056c1/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/319cde17-86fe-4e46-b671-b218013056c1/image.jpg?size=Large"/>
       <itunes:duration>5148</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -565,6 +628,7 @@
       <pubDate>Thu, 20 Aug 2020 12:01:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-f89931a2-aeb9-40c2-9e33-b21801305c84</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f89931a2-aeb9-40c2-9e33-b21801305c84/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f89931a2-aeb9-40c2-9e33-b21801305c84/image.jpg?size=Large"/>
       <itunes:duration>5061</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -574,6 +638,7 @@
       <pubDate>Thu, 13 Aug 2020 12:02:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-faadd196-c4ba-4f5d-bc71-b21801306d7e</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/faadd196-c4ba-4f5d-bc71-b21801306d7e/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/faadd196-c4ba-4f5d-bc71-b21801306d7e/image.jpg?size=Large"/>
       <itunes:duration>5498</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -583,6 +648,7 @@
       <pubDate>Thu, 06 Aug 2020 12:03:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-a8fbc20f-03f4-4ec8-ad04-b21801307737</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a8fbc20f-03f4-4ec8-ad04-b21801307737/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a8fbc20f-03f4-4ec8-ad04-b21801307737/image.jpg?size=Large"/>
       <itunes:duration>5258</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -592,6 +658,7 @@
       <pubDate>Thu, 30 Jul 2020 12:04:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-97cef9e6-e4f6-41f3-af98-b21801309767</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/97cef9e6-e4f6-41f3-af98-b21801309767/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/97cef9e6-e4f6-41f3-af98-b21801309767/image.jpg?size=Large"/>
       <itunes:duration>4727</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -601,6 +668,7 @@
       <pubDate>Thu, 23 Jul 2020 12:05:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-97025369-68ab-416a-aa3e-b21801309fab</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/97025369-68ab-416a-aa3e-b21801309fab/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/97025369-68ab-416a-aa3e-b21801309fab/image.jpg?size=Large"/>
       <itunes:duration>7056</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -610,6 +678,7 @@
       <pubDate>Thu, 16 Jul 2020 12:06:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-ce0d5f37-371f-410b-a269-b2180130a0df</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ce0d5f37-371f-410b-a269-b2180130a0df/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ce0d5f37-371f-410b-a269-b2180130a0df/image.jpg?size=Large"/>
       <itunes:duration>309</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -619,6 +688,7 @@
       <pubDate>Thu, 09 Jul 2020 12:07:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-8cf21765-15a6-4851-966f-b2180130b123</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/8cf21765-15a6-4851-966f-b2180130b123/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/8cf21765-15a6-4851-966f-b2180130b123/image.jpg?size=Large"/>
       <itunes:duration>5389</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -628,6 +698,7 @@
       <pubDate>Thu, 02 Jul 2020 12:08:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-5d5726ac-32f2-4c91-a909-b2180130b4a0</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/5d5726ac-32f2-4c91-a909-b2180130b4a0/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/5d5726ac-32f2-4c91-a909-b2180130b4a0/image.jpg?size=Large"/>
       <itunes:duration>4146</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -637,6 +708,7 @@
       <pubDate>Thu, 25 Jun 2020 12:09:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-428873e6-d90d-43e2-b40a-b2180130ba19</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/428873e6-d90d-43e2-b40a-b2180130ba19/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/428873e6-d90d-43e2-b40a-b2180130ba19/image.jpg?size=Large"/>
       <itunes:duration>5965</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -646,6 +718,7 @@
       <pubDate>Thu, 18 Jun 2020 12:10:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-a8f48b97-1bc6-4dab-a8fd-b2180130c69b</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a8f48b97-1bc6-4dab-a8fd-b2180130c69b/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a8f48b97-1bc6-4dab-a8fd-b2180130c69b/image.jpg?size=Large"/>
       <itunes:duration>4011</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -655,6 +728,7 @@
       <pubDate>Thu, 11 Jun 2020 12:11:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-319c7d29-06cb-4663-b173-b2180130cf0e</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/319c7d29-06cb-4663-b173-b2180130cf0e/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/319c7d29-06cb-4663-b173-b2180130cf0e/image.jpg?size=Large"/>
       <itunes:duration>4502</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -664,6 +738,7 @@
       <pubDate>Thu, 04 Jun 2020 12:12:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-98f3f1cd-94ed-44a4-a468-b2180130d3cf</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/98f3f1cd-94ed-44a4-a468-b2180130d3cf/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/98f3f1cd-94ed-44a4-a468-b2180130d3cf/image.jpg?size=Large"/>
       <itunes:duration>4965</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -673,6 +748,7 @@
       <pubDate>Thu, 28 May 2020 12:13:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-6a89c66e-0ccd-4518-bc39-b2180130f6c6</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/6a89c66e-0ccd-4518-bc39-b2180130f6c6/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/6a89c66e-0ccd-4518-bc39-b2180130f6c6/image.jpg?size=Large"/>
       <itunes:duration>5148</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -682,6 +758,7 @@
       <pubDate>Thu, 21 May 2020 12:14:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-acfd478b-7fe0-41cc-bee9-b2180130da15</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/acfd478b-7fe0-41cc-bee9-b2180130da15/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/acfd478b-7fe0-41cc-bee9-b2180130da15/image.jpg?size=Large"/>
       <itunes:duration>7132</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -691,6 +768,7 @@
       <pubDate>Thu, 14 May 2020 12:15:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-286ecfc1-8f1b-4429-b9fe-b2180130dc44</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/286ecfc1-8f1b-4429-b9fe-b2180130dc44/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/286ecfc1-8f1b-4429-b9fe-b2180130dc44/image.jpg?size=Large"/>
       <itunes:duration>5404</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -700,6 +778,7 @@
       <pubDate>Wed, 13 May 2020 12:16:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-bfe8ba97-4268-4868-a2b2-b2180130e598</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/bfe8ba97-4268-4868-a2b2-b2180130e598/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/bfe8ba97-4268-4868-a2b2-b2180130e598/image.jpg?size=Large"/>
       <itunes:duration>1512</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -709,6 +788,7 @@
       <pubDate>Thu, 07 May 2020 12:17:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-95e6fe09-ef32-4400-9d3b-b2180130f2e3</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/95e6fe09-ef32-4400-9d3b-b2180130f2e3/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/95e6fe09-ef32-4400-9d3b-b2180130f2e3/image.jpg?size=Large"/>
       <itunes:duration>5052</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -718,6 +798,7 @@
       <pubDate>Thu, 30 Apr 2020 12:18:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-ed30c46e-d100-4bb8-85ea-b2180130f84d</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ed30c46e-d100-4bb8-85ea-b2180130f84d/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ed30c46e-d100-4bb8-85ea-b2180130f84d/image.jpg?size=Large"/>
       <itunes:duration>6194</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -727,6 +808,7 @@
       <pubDate>Thu, 23 Apr 2020 12:19:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-e052b00f-6dea-4e66-99de-b21801311486</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e052b00f-6dea-4e66-99de-b21801311486/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e052b00f-6dea-4e66-99de-b21801311486/image.jpg?size=Large"/>
       <itunes:duration>5740</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -736,6 +818,7 @@
       <pubDate>Thu, 16 Apr 2020 12:20:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-7e8dbe87-ec29-425d-8c15-b2180131216c</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/7e8dbe87-ec29-425d-8c15-b2180131216c/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/7e8dbe87-ec29-425d-8c15-b2180131216c/image.jpg?size=Large"/>
       <itunes:duration>8937</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -745,6 +828,7 @@
       <pubDate>Thu, 09 Apr 2020 12:21:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-ca9c97b8-dbb6-4832-b199-b21801312acf</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ca9c97b8-dbb6-4832-b199-b21801312acf/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ca9c97b8-dbb6-4832-b199-b21801312acf/image.jpg?size=Large"/>
       <itunes:duration>4863</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -754,6 +838,7 @@
       <pubDate>Thu, 02 Apr 2020 12:22:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-89ccaf8b-7d58-4a53-88ce-b21801313e4f</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/89ccaf8b-7d58-4a53-88ce-b21801313e4f/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/89ccaf8b-7d58-4a53-88ce-b21801313e4f/image.jpg?size=Large"/>
       <itunes:duration>4314</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -763,6 +848,7 @@
       <pubDate>Thu, 26 Mar 2020 12:23:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-bf37d1ec-b2d6-43d6-9077-b2180131412f</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/bf37d1ec-b2d6-43d6-9077-b2180131412f/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/bf37d1ec-b2d6-43d6-9077-b2180131412f/image.jpg?size=Large"/>
       <itunes:duration>5383</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -772,6 +858,7 @@
       <pubDate>Thu, 19 Mar 2020 12:24:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-cc971fde-5c06-48aa-8a49-b2180131474b</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/cc971fde-5c06-48aa-8a49-b2180131474b/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/cc971fde-5c06-48aa-8a49-b2180131474b/image.jpg?size=Large"/>
       <itunes:duration>8297</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -781,6 +868,7 @@
       <pubDate>Thu, 12 Mar 2020 12:25:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-cceb94b8-0407-4bc7-bcaf-b21801314c9d</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/cceb94b8-0407-4bc7-bcaf-b21801314c9d/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/cceb94b8-0407-4bc7-bcaf-b21801314c9d/image.jpg?size=Large"/>
       <itunes:duration>6047</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -790,6 +878,7 @@
       <pubDate>Thu, 05 Mar 2020 12:26:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-f7ce2fdc-7782-4ee1-a49d-b21801314f93</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f7ce2fdc-7782-4ee1-a49d-b21801314f93/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f7ce2fdc-7782-4ee1-a49d-b21801314f93/image.jpg?size=Large"/>
       <itunes:duration>6630</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -799,6 +888,7 @@
       <pubDate>Thu, 27 Feb 2020 12:27:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-57fe1e25-03cc-4df3-847a-b218013156e9</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/57fe1e25-03cc-4df3-847a-b218013156e9/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/57fe1e25-03cc-4df3-847a-b218013156e9/image.jpg?size=Large"/>
       <itunes:duration>4979</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -808,6 +898,7 @@
       <pubDate>Thu, 20 Feb 2020 12:28:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-c7cfbbfb-901e-4924-8971-b218013161cb</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/c7cfbbfb-901e-4924-8971-b218013161cb/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/c7cfbbfb-901e-4924-8971-b218013161cb/image.jpg?size=Large"/>
       <itunes:duration>5916</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -817,6 +908,7 @@
       <pubDate>Thu, 13 Feb 2020 12:29:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-471f970f-429d-477d-947c-b218013167dd</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/471f970f-429d-477d-947c-b218013167dd/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/471f970f-429d-477d-947c-b218013167dd/image.jpg?size=Large"/>
       <itunes:duration>5626</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -826,6 +918,7 @@
       <pubDate>Thu, 06 Feb 2020 12:30:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-cc43e8c2-d17d-4fbb-b7a0-b21801317497</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/cc43e8c2-d17d-4fbb-b7a0-b21801317497/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/cc43e8c2-d17d-4fbb-b7a0-b21801317497/image.jpg?size=Large"/>
       <itunes:duration>5467</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -835,6 +928,7 @@
       <pubDate>Thu, 30 Jan 2020 12:31:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-48ce6614-b72a-471a-b021-b218013180c8</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/48ce6614-b72a-471a-b021-b218013180c8/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/48ce6614-b72a-471a-b021-b218013180c8/image.jpg?size=Large"/>
       <itunes:duration>4462</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -844,6 +938,7 @@
       <pubDate>Thu, 23 Jan 2020 12:32:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-9fde8380-fdcb-4229-aa59-b2180131a7c3</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/9fde8380-fdcb-4229-aa59-b2180131a7c3/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/9fde8380-fdcb-4229-aa59-b2180131a7c3/image.jpg?size=Large"/>
       <itunes:duration>5405</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -853,6 +948,7 @@
       <pubDate>Thu, 16 Jan 2020 12:33:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-33f902a0-50bd-467b-bdc1-b2180131a8ca</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/33f902a0-50bd-467b-bdc1-b2180131a8ca/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/33f902a0-50bd-467b-bdc1-b2180131a8ca/image.jpg?size=Large"/>
       <itunes:duration>5223</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -862,6 +958,7 @@
       <pubDate>Thu, 09 Jan 2020 12:34:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-d9d218ef-89f3-4f2e-a5fe-b2180131ad24</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d9d218ef-89f3-4f2e-a5fe-b2180131ad24/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d9d218ef-89f3-4f2e-a5fe-b2180131ad24/image.jpg?size=Large"/>
       <itunes:duration>5924</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -871,6 +968,7 @@
       <pubDate>Thu, 02 Jan 2020 12:35:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-f8ba9129-74a4-409d-a8b3-b2180131ae3b</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f8ba9129-74a4-409d-a8b3-b2180131ae3b/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/f8ba9129-74a4-409d-a8b3-b2180131ae3b/image.jpg?size=Large"/>
       <itunes:duration>4096</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -880,6 +978,7 @@
       <pubDate>Fri, 27 Dec 2019 12:36:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-6a425fcb-0e32-4019-8ecc-b2180131afbc</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/6a425fcb-0e32-4019-8ecc-b2180131afbc/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/6a425fcb-0e32-4019-8ecc-b2180131afbc/image.jpg?size=Large"/>
       <itunes:duration>5173</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -889,6 +988,7 @@
       <pubDate>Fri, 06 Dec 2019 12:37:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-792c0452-e3c8-4d24-a7d3-b2180131b5e7</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/792c0452-e3c8-4d24-a7d3-b2180131b5e7/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/792c0452-e3c8-4d24-a7d3-b2180131b5e7/image.jpg?size=Large"/>
       <itunes:duration>7143</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -898,6 +998,7 @@
       <pubDate>Wed, 20 Nov 2019 12:38:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-482ba510-f6fa-4849-9fec-b2180131bb03</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/482ba510-f6fa-4849-9fec-b2180131bb03/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/482ba510-f6fa-4849-9fec-b2180131bb03/image.jpg?size=Large"/>
       <itunes:duration>4647</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -907,6 +1008,7 @@
       <pubDate>Fri, 01 Nov 2019 12:39:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-65bf65a9-92ef-4a07-a5d2-b2180131dfc9</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/65bf65a9-92ef-4a07-a5d2-b2180131dfc9/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/65bf65a9-92ef-4a07-a5d2-b2180131dfc9/image.jpg?size=Large"/>
       <itunes:duration>7295</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -916,6 +1018,7 @@
       <pubDate>Mon, 14 Oct 2019 12:40:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-58e9025a-02bf-49b7-b33e-b2180131f3fa</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/58e9025a-02bf-49b7-b33e-b2180131f3fa/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/58e9025a-02bf-49b7-b33e-b2180131f3fa/image.jpg?size=Large"/>
       <itunes:duration>5692</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -925,6 +1028,7 @@
       <pubDate>Wed, 02 Oct 2019 12:41:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-738b6330-f643-400c-9d4a-b21801320a95</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/738b6330-f643-400c-9d4a-b21801320a95/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/738b6330-f643-400c-9d4a-b21801320a95/image.jpg?size=Large"/>
       <itunes:duration>4024</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -934,6 +1038,7 @@
       <pubDate>Fri, 20 Sep 2019 12:42:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-7e872605-ccba-494d-8941-b2180132152c</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/7e872605-ccba-494d-8941-b2180132152c/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/7e872605-ccba-494d-8941-b2180132152c/image.jpg?size=Large"/>
       <itunes:duration>4433</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -943,6 +1048,7 @@
       <pubDate>Mon, 02 Sep 2019 12:43:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-bbca7bc0-a208-4896-a867-b2180132196d</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/bbca7bc0-a208-4896-a867-b2180132196d/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/bbca7bc0-a208-4896-a867-b2180132196d/image.jpg?size=Large"/>
       <itunes:duration>5257</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -952,6 +1058,7 @@
       <pubDate>Thu, 15 Aug 2019 12:44:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-8dd91b1d-8934-47db-93a4-b21801321c33</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/8dd91b1d-8934-47db-93a4-b21801321c33/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/8dd91b1d-8934-47db-93a4-b21801321c33/image.jpg?size=Large"/>
       <itunes:duration>4590</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -961,6 +1068,7 @@
       <pubDate>Mon, 05 Aug 2019 12:45:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-a1a5a892-2c94-42f0-a282-b21801322170</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a1a5a892-2c94-42f0-a282-b21801322170/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/a1a5a892-2c94-42f0-a282-b21801322170/image.jpg?size=Large"/>
       <itunes:duration>4923</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -970,6 +1078,7 @@
       <pubDate>Sat, 20 Jul 2019 12:46:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-dddf6a6a-fb00-4c01-9de9-b21801323096</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/dddf6a6a-fb00-4c01-9de9-b21801323096/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/dddf6a6a-fb00-4c01-9de9-b21801323096/image.jpg?size=Large"/>
       <itunes:duration>3752</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -979,6 +1088,7 @@
       <pubDate>Fri, 12 Jul 2019 12:47:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-efa6cae0-6426-4507-bcc0-b21801322f3b</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/efa6cae0-6426-4507-bcc0-b21801322f3b/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/efa6cae0-6426-4507-bcc0-b21801322f3b/image.jpg?size=Large"/>
       <itunes:duration>4660</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -988,6 +1098,7 @@
       <pubDate>Thu, 04 Jul 2019 12:48:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-fb9268c9-9000-4f0e-998c-b21801322ff9</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/fb9268c9-9000-4f0e-998c-b21801322ff9/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/fb9268c9-9000-4f0e-998c-b21801322ff9/image.jpg?size=Large"/>
       <itunes:duration>4608</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -997,6 +1108,7 @@
       <pubDate>Wed, 26 Jun 2019 12:49:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-ecd5e9f8-3e17-47d6-9a49-b218013241de</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ecd5e9f8-3e17-47d6-9a49-b218013241de/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/ecd5e9f8-3e17-47d6-9a49-b218013241de/image.jpg?size=Large"/>
       <itunes:duration>4382</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1006,6 +1118,7 @@
       <pubDate>Fri, 07 Jun 2019 12:50:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-aeeb2e2a-1bd2-4deb-8041-b218013249ec</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/aeeb2e2a-1bd2-4deb-8041-b218013249ec/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/aeeb2e2a-1bd2-4deb-8041-b218013249ec/image.jpg?size=Large"/>
       <itunes:duration>4796</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1015,6 +1128,7 @@
       <pubDate>Wed, 29 May 2019 12:51:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-b7f383be-a1e8-452f-8be5-b218013252d6</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/b7f383be-a1e8-452f-8be5-b218013252d6/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/b7f383be-a1e8-452f-8be5-b218013252d6/image.jpg?size=Large"/>
       <itunes:duration>4780</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1024,6 +1138,7 @@
       <pubDate>Sat, 11 May 2019 12:52:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-4360313b-6298-485b-b1c5-b218013272ce</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/4360313b-6298-485b-b1c5-b218013272ce/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/4360313b-6298-485b-b1c5-b218013272ce/image.jpg?size=Large"/>
       <itunes:duration>4717</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1033,6 +1148,7 @@
       <pubDate>Tue, 23 Apr 2019 12:53:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-d9bcf6b3-425c-4c78-b01d-b21801327585</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d9bcf6b3-425c-4c78-b01d-b21801327585/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d9bcf6b3-425c-4c78-b01d-b21801327585/image.jpg?size=Large"/>
       <itunes:duration>4711</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1042,6 +1158,7 @@
       <pubDate>Tue, 09 Apr 2019 12:54:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-e06dd562-ce9d-4f96-aaad-b218013277aa</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e06dd562-ce9d-4f96-aaad-b218013277aa/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e06dd562-ce9d-4f96-aaad-b218013277aa/image.jpg?size=Large"/>
       <itunes:duration>5822</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1051,6 +1168,7 @@
       <pubDate>Sun, 24 Mar 2019 12:55:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-341b1b8e-84ca-47cc-98fd-b2180132766f</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/341b1b8e-84ca-47cc-98fd-b2180132766f/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/341b1b8e-84ca-47cc-98fd-b2180132766f/image.jpg?size=Large"/>
       <itunes:duration>4087</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1060,6 +1178,7 @@
       <pubDate>Fri, 15 Mar 2019 12:56:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-4b8063e5-f61d-4630-8cb7-b21801327a00</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/4b8063e5-f61d-4630-8cb7-b21801327a00/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/4b8063e5-f61d-4630-8cb7-b21801327a00/image.jpg?size=Large"/>
       <itunes:duration>3924</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1069,6 +1188,7 @@
       <pubDate>Thu, 28 Feb 2019 12:57:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-5119bbae-a881-4d65-a924-b21801328545</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/5119bbae-a881-4d65-a924-b21801328545/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/5119bbae-a881-4d65-a924-b21801328545/image.jpg?size=Large"/>
       <itunes:duration>5493</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1078,6 +1198,7 @@
       <pubDate>Sat, 16 Feb 2019 12:58:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-e65bfa2d-4614-493f-a3b5-b21801329f59</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e65bfa2d-4614-493f-a3b5-b21801329f59/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/e65bfa2d-4614-493f-a3b5-b21801329f59/image.jpg?size=Large"/>
       <itunes:duration>4786</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1087,6 +1208,7 @@
       <pubDate>Mon, 28 Jan 2019 12:59:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-98af2eea-fe8e-4d9a-8314-b2180132b79b</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/98af2eea-fe8e-4d9a-8314-b2180132b79b/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/98af2eea-fe8e-4d9a-8314-b2180132b79b/image.jpg?size=Large"/>
       <itunes:duration>3965</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1096,6 +1218,7 @@
       <pubDate>Sun, 06 Jan 2019 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-6235f5be-229b-486b-9d31-b2180132beb9</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/6235f5be-229b-486b-9d31-b2180132beb9/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/6235f5be-229b-486b-9d31-b2180132beb9/image.jpg?size=Large"/>
       <itunes:duration>4918</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1105,6 +1228,7 @@
       <pubDate>Fri, 21 Dec 2018 12:01:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-989f0420-f72c-4395-ba45-b2180132c261</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/989f0420-f72c-4395-ba45-b2180132c261/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/989f0420-f72c-4395-ba45-b2180132c261/image.jpg?size=Large"/>
       <itunes:duration>3744</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1114,6 +1238,7 @@
       <pubDate>Sat, 08 Dec 2018 12:02:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-fc8bbe57-3f6c-40a0-a5c1-b2180132c373</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/fc8bbe57-3f6c-40a0-a5c1-b2180132c373/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/fc8bbe57-3f6c-40a0-a5c1-b2180132c373/image.jpg?size=Large"/>
       <itunes:duration>3345</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1123,6 +1248,7 @@
       <pubDate>Sat, 08 Dec 2018 12:03:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-48748dde-fa1d-46ba-9803-b2180132d216</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/48748dde-fa1d-46ba-9803-b2180132d216/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/48748dde-fa1d-46ba-9803-b2180132d216/image.jpg?size=Large"/>
       <itunes:duration>2719</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1132,6 +1258,7 @@
       <pubDate>Sat, 08 Dec 2018 12:04:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-2ce829f9-5c1c-4a5d-8c9d-b2180132da02</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/2ce829f9-5c1c-4a5d-8c9d-b2180132da02/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/2ce829f9-5c1c-4a5d-8c9d-b2180132da02/image.jpg?size=Large"/>
       <itunes:duration>3171</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1141,6 +1268,7 @@
       <pubDate>Sat, 08 Dec 2018 12:05:00 +0000</pubDate>
       <guid isPermaLink="false">hangar18-omny-93d8a32a-c35f-41d8-be91-b2180132efe7</guid>
       <enclosure url="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/93d8a32a-c35f-41d8-be91-b2180132efe7/audio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://www.omnycontent.com/d/clips/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/93d8a32a-c35f-41d8-be91-b2180132efe7/image.jpg?size=Large"/>
       <itunes:duration>2400</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
