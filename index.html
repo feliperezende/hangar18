@@ -52,7 +52,7 @@ button.s{background:var(--card);color:var(--fg);border:1px solid var(--line);bor
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
 #modal{position:fixed;inset:0;background:#000a;display:none;align-items:flex-end;justify-content:center;z-index:50}
 #modal.on{display:flex}
-.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%;max-width:640px;max-height:86vh;overflow:auto;padding:18px 18px calc(22px + env(safe-area-inset-bottom))}
+.sheet{will-change:transform;background:var(--card);border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%;max-width:640px;max-height:86vh;overflow:auto;padding:18px 18px calc(22px + env(safe-area-inset-bottom))}
 @media(min-width:700px){#modal{align-items:center}.sheet{border-radius:18px}}
 .sheet h2{margin:4px 0 6px;font-size:20px;line-height:1.25}
 .sheet .meta{color:var(--mut);font-size:13px;margin-bottom:12px}
@@ -119,9 +119,9 @@ html{scroll-behavior:smooth}
 #listv,#timev,#mapv,#guestv,#pick{animation:fadeIn .25s ease both}
 #modal.on{animation:fadeIn .22s ease both}
 #modal.on .sheet{animation:sheetUp .32s cubic-bezier(.2,.8,.2,1) both}
-#modal.closing{animation:fadeOut .2s ease both}
-#modal.closing .sheet{animation:sheetDown .22s cubic-bezier(.4,0,1,1) both}
-@media(min-width:700px){#modal.on .sheet{animation:popIn .25s cubic-bezier(.2,.8,.2,1) both}#modal.closing .sheet{animation:fadeOut .18s ease both}}
+#modal.on.closing{animation:none}
+#modal.on.closing .sheet{animation:none}
+@media(min-width:700px){#modal.on .sheet{animation:popIn .25s cubic-bezier(.2,.8,.2,1) both}}
 #dock.on{animation:dockUp .35s cubic-bezier(.2,.8,.2,1) both}
 .geps.on{animation:fadeUp .3s ease both}
 .mcover{opacity:0;transition:opacity .4s ease}.mcover.ld{opacity:1}
@@ -352,7 +352,19 @@ function buildModal(e){
   const sm=document.createElement("div");sm.className="small";sm.textContent="Resumo baseado na descrição original do episódio.";sh.appendChild(sm);
   $("modal").classList.remove("closing");$("modal").classList.add("on");$("sheet").scrollTop=0;document.body.style.overflow="hidden";
 }
-function closeModal(){const m=$("modal");if(!m.classList.contains("on")||m.classList.contains("closing"))return;m.classList.add("closing");setTimeout(()=>{m.classList.remove("on","closing")},210);document.body.style.overflow="";if($("listv").style.display!=="none")render();else if($("timev").style.display!=="none")renderTime(true)}
+function closeModal(){
+  const m=$("modal"),sh=$("sheet");if(!m.classList.contains("on")||m.classList.contains("closing"))return;
+  m.classList.add("closing");
+  const done=()=>{m.classList.remove("on","closing");sh.style.transform="";m.style.opacity="";document.body.style.overflow="";
+    // redesenha só depois da animação, para não travar a saída no celular
+    setTimeout(()=>{if($("listv").style.display!=="none")render();else if($("timev").style.display!=="none")renderTime(true)},30)};
+  if(RM()||!sh.animate){done();return}
+  const wide=window.innerWidth>=700;
+  const a1=sh.animate(wide?[{opacity:1,transform:"none"},{opacity:0,transform:"scale(.96)"}]:[{transform:"translateY(0)"},{transform:"translateY(100%)"}],{duration:wide?180:260,easing:"cubic-bezier(.4,0,1,1)",fill:"forwards"});
+  m.animate([{backgroundColor:getComputedStyle(m).backgroundColor},{backgroundColor:"rgba(0,0,0,0)"}],{duration:wide?180:260,easing:"ease",fill:"forwards"});
+  let fin=false;const end=()=>{if(fin)return;fin=true;m.getAnimations().forEach(x=>x.cancel());sh.getAnimations().forEach(x=>x.cancel());done()};
+  a1.onfinish=end;setTimeout(end,400);
+}
 $("modal").addEventListener("click",ev=>{if(ev.target.id==="modal")closeModal()});
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape")closeModal()});
 $("q").oninput=render;
