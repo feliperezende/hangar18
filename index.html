@@ -142,10 +142,19 @@ button:active,.chip:active,.tab:active,a.pl:active,.cc a:active,.play:active,.ne
 .sheet.swapping>*{opacity:0;transform:translateY(6px)}
 #tip.leaving{animation:fadeOut .15s ease both!important}
 #dock.leaving{animation:sheetDown .25s ease both!important}
+html,body{overscroll-behavior-y:none}
+#ptr{position:fixed;left:50%;top:0;z-index:60;width:44px;height:44px;margin-left:-22px;border-radius:50%;background:var(--card);border:1px solid var(--line);
+  display:grid;place-items:center;font-size:20px;box-shadow:0 6px 20px #0008;transform:translateY(-60px);opacity:0;pointer-events:none}
+#ptr.back{transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s ease}
+#ptr.ready{border-color:var(--acc)}
+#ptr.spin span{animation:ptrspin .8s linear infinite}
+#ptr span{display:inline-block}
+@keyframes ptrspin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<div id="ptr"><span>🛸</span></div>
 <header>
   <div class="logo"><img src="https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large" alt="Hangar 18" onload="this.classList.add('ld')" onerror="this.parentNode.textContent='🛸'"></div>
   <div><h1>Hangar 18</h1><p id="sub1">▶ abre o MP3 original, sem anúncios · toque no título para ver detalhes</p><a class="sub" id="feedlink" href="feed.xml" style="display:none">📡 Assinar no app de podcast (feed RSS)</a></div>
@@ -609,6 +618,26 @@ async function loadRealGeo(){
   }catch(x){console.log("estados",x)}
 }
 $("tTime").onclick=()=>showView("time");$("tGuest").onclick=()=>showView("guest");$("tList").onclick=()=>showView("list");$("tMap").onclick=()=>showView("map");
+
+// ===== Puxar para baixo para atualizar =====
+(function(){
+  const el=$("ptr"),ic=el.firstChild,TH=80,MAX=130;let y0=null,dy=0,busy=false;
+  const blocked=t=>$("modal").classList.contains("on")||(t&&t.closest&&t.closest("#map,#dock,input,select,.chips"));
+  const set=(d,o)=>{el.style.transform="translateY("+(d-50)+"px)";el.style.opacity=o;ic.style.transform="rotate("+(d*3)+"deg)"};
+  addEventListener("touchstart",ev=>{if(busy||window.scrollY>0||blocked(ev.target)||ev.touches.length>1){y0=null;return}y0=ev.touches[0].clientY;dy=0;el.classList.remove("back")},{passive:true});
+  addEventListener("touchmove",ev=>{if(y0===null)return;const raw=ev.touches[0].clientY-y0;
+    if(raw<=0||window.scrollY>0){if(dy){dy=0;set(0,0)}return}
+    dy=Math.min(MAX,raw*.5);set(dy,Math.min(1,dy/TH));el.classList.toggle("ready",dy>=TH);
+    if(ev.cancelable)ev.preventDefault()},{passive:false});
+  addEventListener("touchend",()=>{if(y0===null)return;y0=null;el.classList.add("back");
+    if(dy>=TH){busy=true;set(70,1);el.classList.add("spin");
+      const playing=typeof au!=="undefined"&&au.src&&!au.paused;
+      if(playing){ // não interrompe o episódio: atualiza só a tela
+        setTimeout(()=>{renderCont();chips();if($("timev").style.display==="block")renderTime(true);else if($("guestv").style.display==="block")renderGuests();else if($("mapv").style.display!=="block"){window._lastSig=null;render()}
+          el.classList.remove("spin","ready");set(0,0);busy=false},700);
+      }else fetch(location.href,{cache:"reload"}).catch(()=>{}).finally(()=>setTimeout(()=>location.reload(),350))}
+    else{set(0,0);el.classList.remove("ready")}dy=0});
+})();
 chips();renderCont();render();
 </script>
 </body>
