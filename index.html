@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hangar 18 · Player</title>
-<link rel="alternate" type="application/rss+xml" title="Hangar 18 (sem anúncios)" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Hangar 18" href="feed.xml">
 <style>
 :root{--bg:#0b0f14;--card:#141b24;--line:#223041;--fg:#e8eef5;--mut:#8da0b5;--acc:#7CFFB2}
 *{box-sizing:border-box}
@@ -157,7 +157,7 @@ html,body{overscroll-behavior-y:none}
 <div id="ptr"><span>🛸</span></div>
 <header>
   <div class="logo"><img src="https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large" alt="Hangar 18" onload="this.classList.add('ld')" onerror="this.parentNode.textContent='🛸'"></div>
-  <div><h1>Hangar 18</h1><p id="sub1">▶ abre o MP3 original, sem anúncios · toque no título para ver detalhes</p><a class="sub" id="feedlink" href="feed.xml" style="display:none">📡 Assinar no app de podcast (feed RSS)</a></div>
+  <div><h1>Hangar 18</h1><p id="sub1">▶ abre o MP3 original · toque no título para ver detalhes</p><a class="sub" id="feedlink" href="feed.xml" style="display:none">📡 Assinar no app de podcast (feed RSS)</a></div>
 </header>
 <div class="wrap">
   <div class="tabs"><button class="tab on" id="tList">📋 Lista</button><button class="tab" id="tTime">🕰️ Tempo</button><button class="tab" id="tMap">🗺️ Mapa</button><button class="tab" id="tGuest">🎙️ Convidados</button></div>
@@ -489,7 +489,7 @@ function playEp(e){
     try{ms.setActionHandler("nexttrack",()=>{const n=nextOf(e);if(n){markOpen(n[0]);playEp(n[0])}})}catch(x){}}
 }
 if(INPAGE){
-  $("sub1").textContent="▶ toca aqui mesmo, sem anúncios · toque no título para ver detalhes";$("feedlink").style.display="inline-block";
+  $("sub1").textContent="▶ toca aqui mesmo · toque no título para ver detalhes";$("feedlink").style.display="inline-block";
   document.addEventListener("click",ev=>{const a=ev.target.closest&&ev.target.closest("a");if(!a||!/\/audio\.mp3$/.test(a.href))return;
     const e=FALLBACK.find(x=>x.url===a.href);if(!e)return;ev.preventDefault();closeModal();playEp(e)},true);
   $("dplay").onclick=()=>au.paused?au.play():au.pause();
