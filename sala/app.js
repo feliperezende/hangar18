@@ -30,7 +30,7 @@ const tex=async(n,o={})=>{const b=await bytes(A+n),img=await createImageBitmap(n
   let t;if(img){t=new THREE.Texture(img);t.flipY=false}else{const i=new Image();i.src=URL.createObjectURL(new Blob([b]));await i.decode();t=new THREE.Texture(i)}
   t.wrapS=t.wrapT=o.rep?THREE.RepeatWrapping:THREE.ClampToEdgeWrapping;if(o.wrapS)t.wrapS=THREE.RepeatWrapping;t.minFilter=THREE.LinearMipmapLinearFilter;t.anisotropy=o.an||4;t.needsUpdate=true;return t};
 const names=['atlas','map','cal','papers','deckface','crt','sign','doors','vu','frost','poster','clock'],T={};
-const [eps,meta,raw]=await Promise.all([json(A+'episodes.json'),json(A+'room.json?v=3'),bytes(A+'room.bin?v=3').then(inflate),
+const [eps,meta,raw]=await Promise.all([json(A+'episodes.json'),json(A+'room.json?v=4'),bytes(A+'room.bin?v=4').then(inflate),
   tex('noise.png',{rep:1}).then(t=>T.noise=t),tex('env_idle.jpg',{wrapS:1,an:1}).then(t=>T.e0=t),tex('env_air.jpg',{wrapS:1,an:1}).then(t=>T.e1=t),
   ...names.map(n=>tex(n+(n==='papers'?'.jpg?v=2':'.jpg'),{an:n==='atlas'?8:4}).then(t=>T[n]=t)),
   Promise.race([Promise.all(['84px Anton','700 30px "Archivo Narrow"','700 30px Cousine'].map(f=>document.fonts.load(f,'Aã0'))),new Promise(r=>setTimeout(r,4000))]).catch(()=>{})]);
