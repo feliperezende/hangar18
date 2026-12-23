@@ -30,7 +30,7 @@ const tex=async(n,o={})=>{const b=await bytes(A+n),img=await createImageBitmap(n
   let t;if(img){t=new THREE.Texture(img);t.flipY=false}else{const i=new Image();i.src=URL.createObjectURL(new Blob([b]));await i.decode();t=new THREE.Texture(i)}
   t.wrapS=t.wrapT=o.rep?THREE.RepeatWrapping:THREE.ClampToEdgeWrapping;if(o.wrapS)t.wrapS=THREE.RepeatWrapping;t.minFilter=THREE.LinearMipmapLinearFilter;t.anisotropy=o.an||4;t.needsUpdate=true;return t};
 const names=['atlas','map','cal','papers','deckface','crt','sign','doors','vu','frost','poster','clock'],T={};
-const [eps,meta,raw]=await Promise.all([json(A+'episodes.json'),json(A+'room.json?v=2'),bytes(A+'room.bin?v=2').then(inflate),
+const [eps,meta,raw]=await Promise.all([json(A+'episodes.json'),json(A+'room.json?v=3'),bytes(A+'room.bin?v=3').then(inflate),
   tex('noise.png',{rep:1}).then(t=>T.noise=t),tex('env_idle.jpg',{wrapS:1,an:1}).then(t=>T.e0=t),tex('env_air.jpg',{wrapS:1,an:1}).then(t=>T.e1=t),
   ...names.map(n=>tex(n+(n==='papers'?'.jpg?v=2':'.jpg'),{an:n==='atlas'?8:4}).then(t=>T[n]=t)),
   Promise.race([Promise.all(['84px Anton','700 30px "Archivo Narrow"','700 30px Cousine'].map(f=>document.fonts.load(f,'Aã0'))),new Promise(r=>setTimeout(r,4000))]).catch(()=>{})]);
@@ -197,7 +197,7 @@ add(at(.25,1.86,1.46),[.17,.17,.04],()=>'Relógio',()=>say('Parado às 03:18.'))
 add(at(1.55,1.1,1.47),[.55,1.1,.05],()=>'Porta',()=>{hit(180,.16,.7);say('Trancada. A luz do corredor continua acesa.')});
 add(at(-1.15,.5,1.05),[1,.42,.45],()=>'Sentar para ouvir',()=>{sit=true;go(-.85,1.02,.98,.35,1.28,-3.4,1.6)});
 add(rec.blank,[.075,.05,.02],()=>'Fita sem rótulo',()=>say('Sem rótulo e toda desenrolada. Esta não toca mais.'));
-add(at(.62,1.3,-13.6),[3.6,1.35,3.6],()=>'?',()=>say('Seja o que for, está coberto.'),40);items[items.length-1].out=true;
+add(at(.62,1.3,-13.6),[3.6,1.35,3.6],()=>'?',()=>say('Alguém começou a puxar a lona. Não terminou.'),40);items[items.length-1].out=true;
 // papers and photos: every one is real or a typed card, and opens with its source
 const LIC={'CC BY-SA 4.0':'by-sa/4.0','CC BY-SA 3.0':'by-sa/3.0','CC BY-SA 2.0':'by-sa/2.0','CC BY 3.0':'by/3.0'},lnk=(t,u)=>{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noreferrer';a.textContent=t;return a};
 let docT=0;$('doc')?.addEventListener('click',e=>{if(performance.now()-docT<450){e.stopPropagation();e.preventDefault()}},true); // the tap that opens it must not also press what appears under the finger

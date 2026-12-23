@@ -24,7 +24,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f0c2
 <style>
 #view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline:0}
 #view.drag{cursor:grabbing}#view.hot{cursor:pointer}
-#start{position:fixed;inset:0;z-index:30;background:var(--dark) url(assets/sala.jpg) center/cover;display:flex;align-items:flex-end;transition:opacity 1.1s}
+#start{position:fixed;inset:0;z-index:30;background:var(--dark) url(assets/sala.jpg?v=3) center/cover;display:flex;align-items:flex-end;transition:opacity 1.1s}
 #start.go{opacity:0;pointer-events:none}
 #start::before{content:"";position:absolute;inset:0;background:linear-gradient(#0b0d0e00 25%,#0b0d0ee0 78%)}
 #start>div{position:relative;width:100%;max-width:640px;padding:24px calc(24px + var(--sar)) calc(32px + var(--sab)) calc(24px + var(--sal))}
@@ -142,6 +142,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f0c2
 </aside>
 <audio id="au" preload="none"></audio>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js"}}</script>
-<script type="module" src="app.js?v=2"></script>
+<script type="module" src="app.js?v=3"></script>
 </body>
 </html>
