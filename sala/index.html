@@ -108,6 +108,23 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f0c2
 </section>
 
 <style>
+#doc{position:fixed;z-index:25;inset:0;background:#0b0c0df2;display:grid;grid-template-columns:minmax(0,1fr) min(400px,38vw)}
+#dimg{overflow:auto;display:grid;padding:calc(16px + var(--sat)) 16px calc(16px + var(--sab));min-height:0;overscroll-behavior:contain;touch-action:pan-x pan-y}
+#dimg img{margin:auto;max-width:100%;max-height:calc(100dvh - 32px - var(--sat) - var(--sab));cursor:zoom-in;background:#cfc4a6}
+#dimg.z img{max-width:none;max-height:none;width:max(180%,900px);cursor:zoom-out}
+#dtx{background:var(--paper);color:var(--ink);padding:calc(12px + var(--sat)) calc(18px + var(--sar)) calc(16px + var(--sab)) 18px;overflow:auto;min-height:0}
+#dtx .h{display:flex;align-items:flex-start;gap:8px}#dtx h2{font:700 20px/1.25 Cousine,"Liberation Mono",monospace;margin:10px 0 0;flex:1;overflow-wrap:anywhere}
+#dtx .h button{width:44px;height:44px;font-size:26px;flex:none;margin-right:-8px}
+#dtx p{margin:10px 0 0}#dcred{font-size:14px;color:#5a4c3c}#dcred a{color:inherit}
+#dtx h3{font-size:15px;margin:18px 0 0}#dlist{list-style:none;margin:0;padding:0}
+@media (max-aspect-ratio:1/1){#doc{grid-template-columns:none;grid-template-rows:minmax(0,1fr) minmax(0,42dvh)}#dimg img{max-height:calc(58dvh - 32px - var(--sat))}#dimg{padding-bottom:16px}#dtx{padding-top:4px}}
+</style>
+<div id="doc" hidden role="dialog" aria-modal="true" aria-labelledby="dttl">
+  <div id="dimg"><img id="dpic" alt=""></div>
+  <div id="dtx"><div class="h"><h2 id="dttl"></h2><button id="dclose" aria-label="Fechar">×</button></div><p id="dtxt"></p><p id="dcred"></p><h3 id="dh3"></h3><ul id="dlist"></ul></div>
+</div>
+
+<style>
 #cat{position:fixed;z-index:20;inset:0 0 0 auto;width:min(440px,100vw);background:var(--paper);color:var(--ink);display:flex;flex-direction:column;padding:calc(12px + var(--sat)) calc(16px + var(--sar)) 0 16px;box-shadow:-20px 0 60px #000c}
 #cat h2{font:400 32px/1 Anton,"Archivo Narrow",sans-serif;margin:0;flex:1}
 #cat .h{display:flex;align-items:center}#cat .h button{width:44px;height:44px;font-size:26px}
@@ -125,6 +142,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f0c2
 </aside>
 <audio id="au" preload="none"></audio>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js"}}</script>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=2"></script>
 </body>
 </html>

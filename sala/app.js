@@ -30,9 +30,9 @@ const tex=async(n,o={})=>{const b=await bytes(A+n),img=await createImageBitmap(n
   let t;if(img){t=new THREE.Texture(img);t.flipY=false}else{const i=new Image();i.src=URL.createObjectURL(new Blob([b]));await i.decode();t=new THREE.Texture(i)}
   t.wrapS=t.wrapT=o.rep?THREE.RepeatWrapping:THREE.ClampToEdgeWrapping;if(o.wrapS)t.wrapS=THREE.RepeatWrapping;t.minFilter=THREE.LinearMipmapLinearFilter;t.anisotropy=o.an||4;t.needsUpdate=true;return t};
 const names=['atlas','map','cal','papers','deckface','crt','sign','doors','vu','frost','poster','clock'],T={};
-const [eps,meta,raw]=await Promise.all([json(A+'episodes.json'),json(A+'room.json'),bytes(A+'room.bin').then(inflate),
+const [eps,meta,raw]=await Promise.all([json(A+'episodes.json'),json(A+'room.json?v=2'),bytes(A+'room.bin?v=2').then(inflate),
   tex('noise.png',{rep:1}).then(t=>T.noise=t),tex('env_idle.jpg',{wrapS:1,an:1}).then(t=>T.e0=t),tex('env_air.jpg',{wrapS:1,an:1}).then(t=>T.e1=t),
-  ...names.map(n=>tex(n+'.jpg',{an:n==='atlas'?8:4}).then(t=>T[n]=t)),
+  ...names.map(n=>tex(n+(n==='papers'?'.jpg?v=2':'.jpg'),{an:n==='atlas'?8:4}).then(t=>T[n]=t)),
   Promise.race([Promise.all(['84px Anton','700 30px "Archivo Narrow"','700 30px Cousine'].map(f=>document.fonts.load(f,'Aã0'))),new Promise(r=>setTimeout(r,4000))]).catch(()=>{})]);
 
 // ------------------------------------------------------------------ materials
@@ -177,7 +177,7 @@ for(const e of eps){if(!e.p)continue;const[la,lo]=e.p,x=(lo+76)/44-.5,y=.5-(7.5-
  const m=mat({live:1,E:new V3(.10,.11,.12)});for(const s of spots){const o=mesh(g,m);o.position.set(s.x,s.y,.018).applyMatrix4(mapM);scene.add(o);s.w=o.position.clone();s.o=o}}
 function place(s){$('ptit').textContent=s.n;$('plist').replaceChildren(...s.l.map(row));show('place')}
 function row(e){const li=document.createElement('li'),b=document.createElement('button'),n=document.createElement('span'),t=document.createElement('span'),m=document.createElement('small');b.className='rowb';b.style.setProperty('--c',CAT[e.c][1]);n.className='num';n.textContent=e.n?num(e):'·';t.className='t';t.textContent=e.t;m.textContent=[br(e.d),fmt(e.s),e.p&&e.p[2]].filter(Boolean).join(' · ');t.append(m);b.append(n,t);if(seen[e.u])b.classList.add('seen');b.onclick=()=>fetchTape(e.i);li.append(b);return li}
-async function fetchTape(i){$('cat').hidden=true;$('place').hidden=true;if(busy)return;const h=new V3().setFromMatrixPosition(homes[i]);
+async function fetchTape(i){$('cat').hidden=true;$('place').hidden=true;closeDoc();if(busy)return;const h=new V3().setFromMatrixPosition(homes[i]);
   if(i===deck){await deckView();return say('Essa fita está no gravador. Aperte play.')}
   if(h.x<-2.2)await go(-1.42,1.62,clamp(h.z,-2.05,.25),h.x,h.y+.02,h.z,1.5);else await deckView();await take(i)}
 
@@ -198,6 +198,15 @@ add(at(1.55,1.1,1.47),[.55,1.1,.05],()=>'Porta',()=>{hit(180,.16,.7);say('Tranca
 add(at(-1.15,.5,1.05),[1,.42,.45],()=>'Sentar para ouvir',()=>{sit=true;go(-.85,1.02,.98,.35,1.28,-3.4,1.6)});
 add(rec.blank,[.075,.05,.02],()=>'Fita sem rótulo',()=>say('Sem rótulo e toda desenrolada. Esta não toca mais.'));
 add(at(.62,1.3,-13.6),[3.6,1.35,3.6],()=>'?',()=>say('Seja o que for, está coberto.'),40);items[items.length-1].out=true;
+// papers and photos: every one is real or a typed card, and opens with its source
+const LIC={'CC BY-SA 4.0':'by-sa/4.0','CC BY-SA 3.0':'by-sa/3.0','CC BY-SA 2.0':'by-sa/2.0','CC BY 3.0':'by/3.0'},lnk=(t,u)=>{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noreferrer';a.textContent=t;return a};
+let docT=0;$('doc')?.addEventListener('click',e=>{if(performance.now()-docT<450){e.stopPropagation();e.preventDefault()}},true); // the tap that opens it must not also press what appears under the finger
+function openDoc(d){docT=performance.now();$('dpic').src=`assets/docs/${d.id}.jpg`;$('dpic').alt=d.t;$('dimg').className='';$('dttl').textContent=d.t;$('dtxt').textContent=d.x;
+  const c=$('dcred');if(d.k==='ficha')c.textContent='Ficha escrita para esta sala, a partir das descrições dos episódios.';else{c.replaceChildren(`Crédito: ${d.by}${/[.!]$/.test(d.by)?"":"."} `,LIC[d.li]?lnk(d.li,`https://creativecommons.org/licenses/${LIC[d.li]}/deed.pt`):d.li,'. ',lnk('Original no Wikimedia Commons',encodeURI(d.u).replace(/\?/g,'%3F')),'. Imagem recortada; na sala, aparece envelhecida.')}
+  $('dh3').textContent=d.e.length>1?'Fitas ligadas a isto':'Fita ligada a isto';$('dlist').replaceChildren(...d.e.map(i=>row(eps[i])));$('doc').hidden=false;$('tip').hidden=true;hit(3200,.09,.12,.7);$('dtx').scrollTop=0;$('dclose').focus({preventScroll:true})}
+const closeDoc=()=>{if($('doc')?.hidden!==false)return;$('doc').hidden=true;$('dpic').removeAttribute('src');view.focus({preventScroll:true})};
+if($('doc')){$('dclose').onclick=closeDoc;$('dpic').onclick=()=>{const b=$('dimg'),z=b.classList.toggle('z');if(z){b.scrollLeft=(b.scrollWidth-b.clientWidth)/2;b.scrollTop=0}};$('dimg').onclick=e=>{if(e.target===$('dimg'))closeDoc()}}
+for(const d of $('doc')?meta.docs||[]:[]){const m=new M4().fromArray(d.m),lie=d.m[9]>.7&&d.m[13]<.2;add(m,[d.w/2+.008,d.h/2+.008,.03],()=>d.t,()=>openDoc(d),lie?2.5:4)}
 const ray=new THREE.Raycaster,nd=new THREE.Vector2;
 function aim(cx,cy){nd.set(cx/innerWidth*2-1,1-cy/innerHeight*2);ray.setFromCamera(nd,cam);const o=ray.ray.origin,d=ray.ray.direction,lo=new V3,ld=new V3;let best=null,bt=1e9;
   for(const it of items){lo.copy(o).applyMatrix4(it.inv);ld.copy(d).transformDirection(it.inv);let a=-1e9,b=1e9,ok=true;for(let k=0;k<3;k++){const O=lo.getComponent(k),q=ld.getComponent(k),h=it.h[k];if(Math.abs(q)<1e-8){if(Math.abs(O)>h)ok=false;continue}let t0=(-h-O)/q,t1=(h-O)/q;if(t0>t1)[t0,t1]=[t1,t0];a=Math.max(a,t0);b=Math.min(b,t1)}
@@ -217,7 +226,7 @@ const up=e=>{if(!ptr||e.pointerId!==ptr.id)return;const p=ptr;ptr=null;view.clas
 const st=$('stick'),kn=st.querySelector('i');let sp=null;const sm=e=>{const r=st.getBoundingClientRect(),x=e.clientX-r.left-56,y=e.clientY-r.top-56,l=Math.hypot(x,y),q=Math.min(1,l/46),a=l?q/l:0;stick.x=x*a;stick.y=y*a;kn.style.transform=`translate(${stick.x*40}px,${stick.y*40}px)`};
 st.addEventListener('pointerdown',e=>{sp=e.pointerId;st.setPointerCapture(sp);sm(e);e.preventDefault()});st.addEventListener('pointermove',e=>{if(e.pointerId===sp)sm(e)});for(const t of['pointerup','pointercancel'])st.addEventListener(t,()=>{sp=null;stick.x=stick.y=0;kn.style.transform=''});
 const typing=()=>document.activeElement?.tagName==='INPUT'&&document.activeElement.type!=='range';
-addEventListener('keydown',e=>{if(!entered||e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==='Escape'){if(!$('cat').hidden)return closeCat();if(!$('place').hidden)return panel();return putBack()}if(typing()||!$('cat').hidden)return;const k=e.code;
+addEventListener('keydown',e=>{if(!entered||e.ctrlKey||e.metaKey||e.altKey)return;if($('doc')?.hidden===false){if(e.key==='Escape')closeDoc();return}if(e.key==='Escape'){if(!$('cat').hidden)return closeCat();if(!$('place').hidden)return panel();return putBack()}if(typing()||!$('cat').hidden)return;const k=e.code;
   if(/^(Key[WASDQE]|Arrow)/.test(k)&&document.activeElement?.type!=='range'){keysDown[k]=1;if(k.startsWith('Arrow'))e.preventDefault()}if(e.repeat)return;if(k==='KeyF')lantern();if(k==='KeyC'){openCat();e.preventDefault()}if(k==='Space'&&document.activeElement?.tagName!=='BUTTON'){e.preventDefault();ready?toggle():hand>=0?playHand():0}});
 addEventListener('keyup',e=>{keysDown[e.code]=0});addEventListener('blur',()=>{for(const k in keysDown)keysDown[k]=0});
 let lamp=false;const lantern=()=>{lamp=!lamp;$('blan').setAttribute('aria-pressed',lamp);click()};
@@ -271,5 +280,5 @@ let lt=0;function loop(n){const dt=Math.min(.05,(n-lt)/1000||.016);const real=n-
 frame(.016);
 bar.style.transform='scaleX(1)';btxt.textContent='Entrar';$('enter').disabled=false;
 $('enter').onclick=()=>{if(entered)return;entered=true;sound();AC?.resume?.();$('start').classList.add('go');setTimeout(()=>$('start').hidden=true,1200);$('top').hidden=false;$('stick').hidden=false;view.focus({preventScroll:true});layout();setTimeout(()=>say(touch?'As fitas estão na estante à esquerda. Toque em uma.':'As fitas estão na estante à esquerda. Clique em uma.',6000),1500)};
-if(test)window.sala={frame,P,take,playHand,fetchTape,key,go,place,spots,aim,tap,on,G,lantern,cam,R,get s(){return{busy,hand,deck,ready,playing:playing(),ghost}},scene,U};else requestAnimationFrame(loop);
+if(test)window.sala={openDoc,items,meta,frame,P,take,playHand,fetchTape,key,go,place,spots,aim,tap,on,G,lantern,cam,R,get s(){return{busy,hand,deck,ready,playing:playing(),ghost}},scene,U};else requestAnimationFrame(loop);
 }
