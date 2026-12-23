@@ -2,12 +2,12 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Hangar 18</title>
-    <link>https://feliperezende.github.io/hangar18/</link>
-    <atom:link href="https://feliperezende.github.io/hangar18/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://hangar.resenha.org/</link>
+    <atom:link href="https://hangar.resenha.org/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Feed pessoal do podcast Hangar 18, de Cristiano Zoucas e Fernando Ribas, apontando para os arquivos de áudio originais hospedados na Omny. Uso pessoal.</description>
     <language>pt-br</language>
     <itunes:image href="https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large"/>
-    <image><url>https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large</url><title>Hangar 18</title><link>https://feliperezende.github.io/hangar18/</link></image>
+    <image><url>https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/29cef2aa-4f59-447b-b894-b218012e1ae4/d8bab2a1-c761-4dea-b0cb-b218012e1b07/image.jpg?size=Large</url><title>Hangar 18</title><link>https://hangar.resenha.org/</link></image>
     <itunes:author>Cristiano Zoucas e Fernando Ribas</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"/>
